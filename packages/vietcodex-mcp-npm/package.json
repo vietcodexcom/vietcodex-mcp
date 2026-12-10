@@ -1,6 +1,7 @@
 {
   "name": "@vietcodex/mcp",
-  "version": "1.0.0",
+  "mcpName": "dev.vietcodex/mcp",
+  "version": "1.0.1",
   "description": "Zero-dependency MCP wrapper for Vietcodex CLI (vcx) — 12 local Windows tools for PDF, Office, print preflight, SVG brand kits, catalog photos, and offline OCR redaction.",
   "license": "MIT",
   "homepage": "https://vietcodex.dev/mcp/",
