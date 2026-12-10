@@ -1,0 +1,123 @@
+{
+  "repo": "vietcodexcom/vietcodex-mcp",
+  "publisher": "Vietcodex",
+  "publisherUrl": "https://vietcodex.dev",
+  "cli": {
+    "packageIdentifier": "Vietcodex.Cli",
+    "packageName": "Vietcodex CLI & Local MCP Server",
+    "shortDescription": "Offline-first CLI, .vcxflow pipeline runner, and 12-tool stdio MCP server for Windows document, print, design, and privacy workflows.",
+    "moniker": "vcx",
+    "relativeFilePath": "vcx.exe",
+    "portableCommandAlias": "vcx",
+    "assetName": "vcx-win-x64.zip",
+    "tags": [
+      "cli",
+      "mcp",
+      "offline",
+      "pdf",
+      "ocr",
+      "automation"
+    ]
+  },
+  "apps": [
+    {
+      "appName": "MailHarvest",
+      "displayName": "MailHarvest",
+      "packageIdentifier": "Vietcodex.MailHarvest",
+      "slug": "mailharvest",
+      "executable": "MailHarvest.exe",
+      "csprojRelativePath": "MailHarvest\\src\\MailHarvest.App\\MailHarvest.App.csproj",
+      "iconRelativePath": "MailHarvest\\src\\MailHarvest.App\\Assets\\app.ico",
+      "shortDescription": "Offline bulk .MSG, .EML, and .MBOX email attachment extractor with signature junk filter and Excel audit ledger.",
+      "tags": ["email", "msg", "eml", "mbox", "attachments", "offline"]
+    },
+    {
+      "appName": "MergeMint",
+      "displayName": "MergeMint",
+      "packageIdentifier": "Vietcodex.MergeMint",
+      "slug": "mergemint",
+      "executable": "MergeMint.exe",
+      "csprojRelativePath": "MergeMint\\src\\MergeMint.App\\MergeMint.App.csproj",
+      "iconRelativePath": "",
+      "shortDescription": "Offline Excel & CSV to individual Word (.docx) and per-recipient password-encrypted PDF mail merge studio.",
+      "tags": ["mail-merge", "docx", "pdf", "xlsx", "offline"]
+    },
+    {
+      "appName": "DeckDiet",
+      "displayName": "DeckDiet",
+      "packageIdentifier": "Vietcodex.DeckDiet",
+      "slug": "deckdiet",
+      "executable": "DeckDiet.exe",
+      "csprojRelativePath": "DeckDiet\\src\\DeckDiet.App\\DeckDiet.App.csproj",
+      "iconRelativePath": "DeckDiet\\src\\DeckDiet.App\\Assets\\app.ico",
+      "shortDescription": "Offline PowerPoint, Word, and Excel OpenXML X-Ray analyzer, media compressor, workbook severer, and ghost-font remapper.",
+      "tags": ["pptx", "docx", "xlsx", "compression", "openxml", "offline"]
+    },
+    {
+      "appName": "BatesBinder",
+      "displayName": "BatesBinder",
+      "packageIdentifier": "Vietcodex.BatesBinder",
+      "slug": "batesbinder",
+      "executable": "BatesBinder.exe",
+      "csprojRelativePath": "BatesBinder\\src\\BatesBinder.App\\BatesBinder.App.csproj",
+      "iconRelativePath": "BatesBinder\\src\\BatesBinder.App\\Assets\\app.ico",
+      "shortDescription": "Offline legal exhibit and tender PDF dossier compiler with Safe-Shrink Bates stamping and clickable Table of Contents.",
+      "tags": ["pdf", "bates", "legal", "exhibits", "binder", "offline"]
+    },
+    {
+      "appName": "PressCheck",
+      "displayName": "PressCheck",
+      "packageIdentifier": "Vietcodex.PressCheck",
+      "slug": "presscheck",
+      "executable": "PressCheck.exe",
+      "csprojRelativePath": "PressCheck\\src\\PressCheck.App\\PressCheck.App.csproj",
+      "iconRelativePath": "",
+      "shortDescription": "Offline print PDF preflight workbench for trim/bleed geometry, effective DPI, CMYK ink coverage, and font audits.",
+      "tags": ["pdf", "preflight", "cmyk", "print", "bleed", "offline"]
+    },
+    {
+      "appName": "LogoKitDrop",
+      "displayName": "LogoKit Drop",
+      "packageIdentifier": "Vietcodex.LogoKitDrop",
+      "slug": "logokit-drop",
+      "executable": "LogoKitDrop.exe",
+      "csprojRelativePath": "LogoKitDrop\\src\\LogoKitDrop.App\\LogoKitDrop.App.csproj",
+      "iconRelativePath": "",
+      "shortDescription": "Offline SVG brand deliverable foundry generating multi-colorway logo kits, social avatars, favicons, and Brand Guidelines PDFs.",
+      "tags": ["svg", "logo", "branding", "favicon", "pdf", "offline"]
+    },
+    {
+      "appName": "CatalogPad",
+      "displayName": "CatalogPad",
+      "packageIdentifier": "Vietcodex.CatalogPad",
+      "slug": "catalogpad",
+      "executable": "CatalogPad.exe",
+      "csprojRelativePath": "CatalogPad\\src\\CatalogPad.App\\CatalogPad.App.csproj",
+      "iconRelativePath": "",
+      "shortDescription": "Offline batch e-commerce product photo framing studio with marketplace presets, baseline alignment, and contact shadows.",
+      "tags": ["ecommerce", "product-photos", "amazon", "shopify", "webp", "offline"]
+    },
+    {
+      "appName": "SlimDrop",
+      "displayName": "SlimDrop",
+      "packageIdentifier": "Vietcodex.SlimDrop",
+      "slug": "slimdrop",
+      "executable": "SlimDrop.exe",
+      "csprojRelativePath": "SlimDrop\\src\\SlimDrop.App\\SlimDrop.App.csproj",
+      "iconRelativePath": "SlimDrop\\src\\SlimDrop.App\\Assets\\Images\\app.ico",
+      "shortDescription": "Offline batch image, HEIC, WebP, PNG, JPEG, and PDF compressor with metadata stripping and non-destructive output.",
+      "tags": ["compression", "heic", "webp", "pdf", "exif", "offline"]
+    },
+    {
+      "appName": "SnapCloak",
+      "displayName": "SnapCloak",
+      "packageIdentifier": "Vietcodex.SnapCloak",
+      "slug": "snapcloak",
+      "executable": "SnapCloak.exe",
+      "csprojRelativePath": "SnapCloak\\src\\SnapCloak.App\\SnapCloak.App.csproj",
+      "iconRelativePath": "SnapCloak\\src\\SnapCloak.App\\Assets\\Images\\app_icon.ico",
+      "shortDescription": "Offline screenshot beautifier and Windows OCR PII/API-key redactor with irreversible pixel redaction.",
+      "tags": ["screenshot", "ocr", "redaction", "privacy", "pii", "offline"]
+    }
+  ]
+}

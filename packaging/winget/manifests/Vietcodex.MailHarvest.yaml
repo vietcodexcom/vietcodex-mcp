@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.MailHarvest
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/mailharvest/
+Author: Vietcodex
+PackageName: MailHarvest
+PackageUrl: https://vietcodex.dev/mailharvest/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: Offline bulk .MSG, .EML, and .MBOX email attachment extractor with signature junk filter and Excel audit ledger.
+Tags:
+  - email
+  - msg
+  - eml
+  - mbox
+  - attachments
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.0.0/MailHarvest-Setup-v1.0.0-win-x64.exe
+    InstallerSha256: 7E41D671F2DEE655A7F6DA6DD61834F0445828D631474D82BD397A636CE14294
+ManifestType: singleton
+ManifestVersion: 1.6.0

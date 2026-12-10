@@ -1,0 +1,42 @@
+{
+  "name": "@vietcodex/mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP wrapper for Vietcodex CLI (vcx) — 12 local Windows tools for PDF, Office, print preflight, SVG brand kits, catalog photos, and offline OCR redaction.",
+  "license": "MIT",
+  "homepage": "https://vietcodex.dev/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vietcodexcom/vietcodex-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vietcodexcom/vietcodex-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vietcodex",
+    "vcx",
+    "windows",
+    "pdf",
+    "ocr",
+    "offline"
+  ],
+  "main": "lib/installer.js",
+  "bin": {
+    "vietcodex-mcp": "bin/vietcodex-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

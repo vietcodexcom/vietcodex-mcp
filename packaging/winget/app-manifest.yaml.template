@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: {{PackageIdentifier}}
+PackageVersion: {{Version}}
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/{{Slug}}/
+Author: Vietcodex
+PackageName: {{DisplayName}}
+PackageUrl: https://vietcodex.dev/{{Slug}}/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: {{ShortDescription}}
+Tags:
+{{TagsYaml}}
+Installers:
+{{InstallerBlock}}
+ManifestType: singleton
+ManifestVersion: 1.6.0
