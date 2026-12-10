@@ -1,5 +1,9 @@
 # `@vietcodex/mcp` (`vietcodex-mcp`)
 
+[![vietcodex-mcp MCP server](https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-dev.vietcodex%2Fmcp-2DD4BF)](https://registry.modelcontextprotocol.io/v0/servers?search=vietcodex)
+[![npm version](https://img.shields.io/npm/v/%40vietcodex%2Fmcp)](https://www.npmjs.com/package/@vietcodex/mcp)
+
 Zero-dependency stdio **Model Context Protocol (MCP)** wrapper for [`vcx`](https://vietcodex.dev/mcp/) — Vietcodex Platform's 100% offline Windows 10/11 document, print preflight, brand kit, product photo, and screenshot privacy engine.
 
 - **Zero runtime npm dependencies** (`node >= 18`, pure Node built-ins only)
@@ -80,9 +84,25 @@ Scaffold any starter workflow via `vcx pipeline init <template>`:
 
 ---
 
+## Glama MCP Directory & Online Inspector
+
+Inspect [`vietcodexcom/vietcodex-mcp` on the Glama MCP Server Directory](https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp) before installing locally:
+
+- Browse all 12 tools, metadata, and review the server's quality & security score
+- Test the server interactively using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp/badge" alt="vietcodex-mcp MCP server" />
+</a>
+
+---
+
 ## Links & Licensing
 
+- **Official MCP Registry:** [`dev.vietcodex/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=vietcodex)
+- **Glama MCP Listing:** [https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp](https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp)
 - **MCP Documentation & Installers:** [https://vietcodex.dev/mcp/](https://vietcodex.dev/mcp/)
+- **Free Zero-Upload Browser Tools:** [https://vietcodex.dev/tools/](https://vietcodex.dev/tools/)
 - **Direct Windows Installers & GitHub Releases:** [https://github.com/vietcodexcom/vietcodex-mcp/releases](https://github.com/vietcodexcom/vietcodex-mcp/releases)
 - **Pro Suites & Offline `VCX1` Keys (One-Time, 0 Subscriptions):** [https://vietcodex.dev/pricing](https://vietcodex.dev/pricing)
   - Activate Pro once via `vcx auth activate <YOUR_VCX1_KEY>` (or inside any of the 9 Direct Windows GUI apps).
