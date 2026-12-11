@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.PressCheck
-PackageVersion: 1.0.0
+PackageVersion: 1.1.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.0.0/PressCheck-Setup-v1.0.0-win-x64.exe
-    InstallerSha256: B72EF5ADFB652C3FF23F010E305640949ED0B6F53FA2086F7FEFC63EBBDC245C
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/PressCheck-Setup-v1.1.0-win-x64.exe
+    InstallerSha256: 33595C9D4F36DC821709C6CDC158B0F04531C51923726AC3BAFD71A836E60DCF
 ManifestType: singleton
 ManifestVersion: 1.6.0

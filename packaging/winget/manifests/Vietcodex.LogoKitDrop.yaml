@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.LogoKitDrop
-PackageVersion: 1.0.0
+PackageVersion: 1.1.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.0.0/LogoKitDrop-Setup-v1.0.0-win-x64.exe
-    InstallerSha256: 6881F793B7795C8AAFAD3A85094F52388203132D2EECB829FB32E51B47701F87
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/LogoKitDrop-Setup-v1.1.0-win-x64.exe
+    InstallerSha256: 66AD1FC61E548E832FC9F1C058A5A3C37995D87570EF4A0385D1ECD518395609
 ManifestType: singleton
 ManifestVersion: 1.6.0

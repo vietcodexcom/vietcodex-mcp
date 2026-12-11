@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.DeckDiet
-PackageVersion: 1.0.0
+PackageVersion: 1.1.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.0.0/DeckDiet-Setup-v1.0.0-win-x64.exe
-    InstallerSha256: 8A62E9A831FD76D2951421EBEA7EF3B4293CA9476B65C094B8D6A235AE6794B7
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/DeckDiet-Setup-v1.1.0-win-x64.exe
+    InstallerSha256: BDA527D10521B768B06D384170C706B444A51E2697BC6F28B02550AFF42393D6
 ManifestType: singleton
 ManifestVersion: 1.6.0

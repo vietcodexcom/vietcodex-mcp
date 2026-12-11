@@ -45,7 +45,7 @@ Add the snippet below to your MCP client config (`claude_desktop_config.json`, `
 
 ---
 
-## 12 MCP Tools Exposed by `vcx mcp`
+## 17 MCP Tools Exposed by `vcx mcp`
 
 | Tool | Description | Free Cap (0% Watermark) |
 |---|---|---|
@@ -61,10 +61,15 @@ Add the snippet below to your MCP client config (`claude_desktop_config.json`, `
 | `vcx_slim_compress` | Compress images and PDFs while stripping EXIF/XMP/IPTC metadata | `<= 10` files/run |
 | `vcx_snap_redact` | Offline Windows OCR PII & API-key detection with irreversible pixel redaction | `1` screenshot/run |
 | `vcx_pipeline_run` | Validate (`dryRun`) or execute multi-step `.vcxflow.json` workflows with variable overrides | Runs free when steps fit Free caps |
+| `vcx_ledger_extract` | Extract bank statement/invoice PDFs & images to mathematically reconciled Excel (`.xlsx`) or CSV ledgers (Pro: unlimited pages, multi-file consolidation, invoice tax summary) | `1` file & `<= 3` pages |
+| `vcx_zerotrace_scan` | Read-only Deep Forensics X-Ray scan of Office (`.docx`/`.xlsx`/`.pptx`), PDF, and image metadata leaks | Unlimited |
+| `vcx_zerotrace_scrub` | Strip sensitive metadata & EXIF/GPS traces with mandatory post-scrub verification (Pro: unlimited batch, corporate decoy profile, PDF compliance certificate) | `<= 5` files/run |
+| `vcx_cleanpdf_process` | Offline PDF workbench supporting `merge`, `split`, `compress`, `lock`, and `unlock` with atomic writes (Pro: unlimited pages/files + `lock`/`unlock`) | `merge <= 3` files / `<= 25` pages; `split`/`compress <= 25` pages |
+| `vcx_scalerule_takeoff` | Architectural PDF blueprint vector inspect, calibrated 2-page sample kit, and takeoff BOQ evaluation (Pro: multi-page takeoff, `.xlsx` BOQ & marked-up `.pdf` export) | Unlimited `inspect` + `sample` + 1-page BOQ summary |
 
 ---
 
-## 4 Built-In `.vcxflow.json` Pipeline Templates
+## 6 Built-In `.vcxflow.json` Pipeline Templates
 
 Scaffold any starter workflow via `vcx pipeline init <template>`:
 
@@ -72,6 +77,8 @@ Scaffold any starter workflow via `vcx pipeline init <template>`:
 2. **`ecom-catalog`** — `catalog.pad` (optical center default) → `slim.compress`
 3. **`agency-handoff`** — `logokit.build` (`starter` default) → `press.audit`
 4. **`dev-safe-docs`** — `snap.redact` (1 screenshot default) → `slim.compress`
+5. **`bank-statement-audit`** — `ledger.extract` (1 statement `<= 3` pages default) → `zerotrace.scrub`
+6. **`clean-client-handoff`** — `cleanpdf.process` (`merge` `<= 3` PDFs / `<= 25` pages default) → `zerotrace.scrub`
 
 ---
 
@@ -79,7 +86,7 @@ Scaffold any starter workflow via `vcx pipeline init <template>`:
 
 - **Non-destructive (`OVERWRITE_FORBIDDEN`):** rejects outputs resolving equal to or inside source input paths; all outputs write atomically via `.tmp -> File.Move`.
 - **Canonical path jail (`--allowed-root`):** resolves full paths and NTFS reparse-point / junction targets before reading or writing.
-- **Zero cloud uploads:** all 9 engines and WinRT OCR execute 100% locally on your machine.
+- **Zero cloud uploads:** all 13 engines and WinRT OCR execute 100% locally on your machine.
 - **Supply-chain checksum verification:** refuses extraction and deletes temporary files immediately if `vcx-win-x64.zip` fails SHA-256 verification.
 
 ---
@@ -88,7 +95,7 @@ Scaffold any starter workflow via `vcx pipeline init <template>`:
 
 Inspect [`vietcodexcom/vietcodex-mcp` on the Glama MCP Server Directory](https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp) before installing locally:
 
-- Browse all 12 tools, metadata, and review the server's quality & security score
+- Browse all 17 tools, metadata, and review the server's quality & security score
 - Test the server interactively using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 <a href="https://glama.ai/mcp/servers/vietcodexcom/vietcodex-mcp">
@@ -105,4 +112,4 @@ Inspect [`vietcodexcom/vietcodex-mcp` on the Glama MCP Server Directory](https:/
 - **Free Zero-Upload Browser Tools:** [https://vietcodex.dev/tools/](https://vietcodex.dev/tools/)
 - **Direct Windows Installers & GitHub Releases:** [https://github.com/vietcodexcom/vietcodex-mcp/releases](https://github.com/vietcodexcom/vietcodex-mcp/releases)
 - **Pro Suites & Offline `VCX1` Keys (One-Time, 0 Subscriptions):** [https://vietcodex.dev/pricing](https://vietcodex.dev/pricing)
-  - Activate Pro once via `vcx auth activate <YOUR_VCX1_KEY>` (or inside any of the 9 Direct Windows GUI apps).
+  - Activate Pro once via `vcx auth activate <YOUR_VCX1_KEY>` (or inside any of the 13 Direct Windows GUI apps).

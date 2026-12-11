@@ -5,7 +5,7 @@
   "cli": {
     "packageIdentifier": "Vietcodex.Cli",
     "packageName": "Vietcodex CLI & Local MCP Server",
-    "shortDescription": "Offline-first CLI, .vcxflow pipeline runner, and 12-tool stdio MCP server for Windows document, print, design, and privacy workflows.",
+    "shortDescription": "Offline-first CLI, .vcxflow pipeline runner, and 17-tool stdio MCP server for Windows document, finance, PDF, CAD takeoff, print, design, and privacy workflows.",
     "moniker": "vcx",
     "relativeFilePath": "vcx.exe",
     "portableCommandAlias": "vcx",
@@ -118,6 +118,50 @@
       "iconRelativePath": "SnapCloak\\src\\SnapCloak.App\\Assets\\Images\\app_icon.ico",
       "shortDescription": "Offline screenshot beautifier and Windows OCR PII/API-key redactor with irreversible pixel redaction.",
       "tags": ["screenshot", "ocr", "redaction", "privacy", "pii", "offline"]
+    },
+    {
+      "appName": "LedgerDrop",
+      "displayName": "LedgerDrop",
+      "packageIdentifier": "Vietcodex.LedgerDrop",
+      "slug": "ledgerdrop",
+      "executable": "LedgerDrop.exe",
+      "csprojRelativePath": "LedgerDrop\\src\\LedgerDrop.App\\LedgerDrop.App.csproj",
+      "iconRelativePath": "LedgerDrop\\src\\LedgerDrop.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Offline bank statement and invoice PDF/image to Excel/CSV ledger extractor with mathematical balance reconciliation.",
+      "tags": ["bank-statement", "pdf-to-excel", "accounting", "ledger", "ocr", "offline"]
+    },
+    {
+      "appName": "ZeroTrace",
+      "displayName": "ZeroTrace",
+      "packageIdentifier": "Vietcodex.ZeroTrace",
+      "slug": "zerotrace",
+      "executable": "ZeroTrace.exe",
+      "csprojRelativePath": "ZeroTrace\\src\\ZeroTrace.App\\ZeroTrace.App.csproj",
+      "iconRelativePath": "ZeroTrace\\src\\ZeroTrace.App\\Assets\\app.ico",
+      "shortDescription": "Offline Office, PDF, and image metadata forensics X-Ray inspector, scrubber, corporate decoy stamper, and compliance certificate generator.",
+      "tags": ["metadata", "exif", "privacy", "forensics", "pdf", "offline"]
+    },
+    {
+      "appName": "CleanPdfDesk",
+      "displayName": "CleanPDF Desk",
+      "packageIdentifier": "Vietcodex.CleanPdfDesk",
+      "slug": "cleanpdf-desk",
+      "executable": "CleanPdfDesk.exe",
+      "csprojRelativePath": "CleanPdfDesk\\src\\CleanPdfDesk.App\\CleanPdfDesk.App.csproj",
+      "iconRelativePath": "CleanPdfDesk\\src\\CleanPdfDesk.App\\Assets\\Images\\app_icon.ico",
+      "shortDescription": "Offline PDF workbench to merge, split, organize, compress, sign, and password lock/unlock documents with zero cloud uploads.",
+      "tags": ["pdf", "merge", "split", "compress", "encrypt", "offline"]
+    },
+    {
+      "appName": "ScaleRulePdf",
+      "displayName": "ScaleRule PDF",
+      "packageIdentifier": "Vietcodex.ScaleRulePdf",
+      "slug": "scalerule-pdf",
+      "executable": "ScaleRulePdf.exe",
+      "csprojRelativePath": "ScaleRulePdf\\src\\ScaleRulePdf.App\\ScaleRulePdf.App.csproj",
+      "iconRelativePath": "ScaleRulePdf\\src\\ScaleRulePdf.App\\Assets\\app.ico",
+      "shortDescription": "Offline architectural PDF blueprint scale calibration, magnetic vector takeoff, live-formula Excel BOQ, and marked-up PDF exporter.",
+      "tags": ["takeoff", "blueprint", "cad", "boq", "pdf", "offline"]
     }
   ]
 }

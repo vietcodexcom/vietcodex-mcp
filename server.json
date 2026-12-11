@@ -1,19 +1,19 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.vietcodex/mcp",
-  "title": "Vietcodex Local Windows MCP (12 Offline Tools)",
-  "description": "12 offline Windows tools for PDF, Outlook, PPTX, Bates, print CMYK, SVG logos, and OCR redact.",
+  "title": "Vietcodex Local Windows MCP (17 Offline Tools)",
+  "description": "17 offline Windows tools for PDF, Ledger, ZeroTrace, PPTX, Bates, print CMYK, ScaleRule, and OCR.",
   "websiteUrl": "https://vietcodex.dev/mcp/",
   "repository": {
     "url": "https://github.com/vietcodexcom/vietcodex-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.1.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@vietcodex/mcp",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }
