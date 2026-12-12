@@ -5,7 +5,7 @@
   "cli": {
     "packageIdentifier": "Vietcodex.Cli",
     "packageName": "Vietcodex CLI & Local MCP Server",
-    "shortDescription": "Offline-first CLI, .vcxflow pipeline runner, and 17-tool stdio MCP server for Windows document, finance, PDF, CAD takeoff, print, design, and privacy workflows.",
+    "shortDescription": "Offline-first CLI, .vcxflow pipeline runner, and 20-tool stdio MCP server for Windows document, finance, PDF, CAD takeoff, transcription, folder sorting, QR, print, design, and privacy workflows.",
     "moniker": "vcx",
     "relativeFilePath": "vcx.exe",
     "portableCommandAlias": "vcx",
@@ -162,6 +162,128 @@
       "iconRelativePath": "ScaleRulePdf\\src\\ScaleRulePdf.App\\Assets\\app.ico",
       "shortDescription": "Offline architectural PDF blueprint scale calibration, magnetic vector takeoff, live-formula Excel BOQ, and marked-up PDF exporter.",
       "tags": ["takeoff", "blueprint", "cad", "boq", "pdf", "offline"]
+    },
+    {
+      "appName": "VietcodexDock",
+      "displayName": "Vietcodex Dock & FlowCanvas",
+      "packageIdentifier": "Vietcodex.Dock",
+      "slug": "dock",
+      "executable": "VietcodexDock.exe",
+      "csprojRelativePath": "VietcodexPlatform\\src\\Vietcodex.Dock\\Vietcodex.Dock.csproj",
+      "iconRelativePath": "VietcodexPlatform\\src\\Vietcodex.Dock\\Assets\\app.ico",
+      "bundleVcxCli": true,
+      "shortDescription": "Offline Windows 23-app launcher hub, VCX1 Ed25519 license vault, visual .vcxflow.json FlowCanvas builder, and Hazel-style Watched Folders automator.",
+      "tags": ["launcher", "automation", "workflow", "mcp", "offline", "productivity"]
+    },
+    {
+      "appName": "GhostPrompt",
+      "displayName": "GhostPrompt",
+      "packageIdentifier": "Vietcodex.GhostPrompt",
+      "slug": "ghostprompt",
+      "executable": "GhostPrompt.exe",
+      "csprojRelativePath": "GhostPrompt\\src\\GhostPrompt.App\\GhostPrompt.App.csproj",
+      "iconRelativePath": "GhostPrompt\\src\\GhostPrompt.App\\Assets\\Images\\app.ico",
+      "shortDescription": "Capture-invisible Windows desktop teleprompter and presenter notes overlay hidden from Zoom, Teams, Meet, and OBS screen capture.",
+      "tags": ["teleprompter", "zoom", "obs", "presentation", "privacy", "offline"]
+    },
+    {
+      "appName": "StageVeil",
+      "displayName": "StageVeil",
+      "packageIdentifier": "Vietcodex.StageVeil",
+      "slug": "stageveil",
+      "executable": "StageVeil.exe",
+      "csprojRelativePath": "StageVeil\\src\\StageVeil.App\\StageVeil.App.csproj",
+      "iconRelativePath": "StageVeil\\src\\StageVeil.App\\Assets\\app.ico",
+      "shortDescription": "One-click On-Air screen-share privacy curtain and automatic chat/notification shield for clean demos and live meetings.",
+      "tags": ["screen-share", "privacy", "meetings", "presentations", "curtain", "offline"]
+    },
+    {
+      "appName": "AudioLatch",
+      "displayName": "AudioLatch",
+      "packageIdentifier": "Vietcodex.AudioLatch",
+      "slug": "audiolatch",
+      "executable": "AudioLatch.exe",
+      "csprojRelativePath": "AudioLatch\\src\\AudioLatch.App\\AudioLatch.App.csproj",
+      "iconRelativePath": "",
+      "shortDescription": "WASAPI audio endpoint lock (<100 ms snap-back) and floating microphone mute HUD preventing Bluetooth/HDMI hijacks during calls.",
+      "tags": ["audio", "wasapi", "microphone", "bluetooth", "meetings", "offline"]
+    },
+    {
+      "appName": "ScribeVault",
+      "displayName": "ScribeVault",
+      "packageIdentifier": "Vietcodex.ScribeVault",
+      "slug": "scribevault",
+      "executable": "ScribeVault.exe",
+      "csprojRelativePath": "ScribeVault\\src\\ScribeVault.App\\ScribeVault.App.csproj",
+      "iconRelativePath": "ScribeVault\\src\\ScribeVault.App\\Assets\\Images\\app_icon.ico",
+      "shortDescription": "100% offline local Whisper GGML audio and video transcription studio exporting clean .SRT, .VTT, .TXT, chaptered Markdown, and JSON.",
+      "tags": ["whisper", "transcription", "subtitles", "srt", "meetings", "offline"]
+    },
+    {
+      "appName": "TidyDrop",
+      "displayName": "TidyDrop",
+      "packageIdentifier": "Vietcodex.TidyDrop",
+      "slug": "tidydrop",
+      "executable": "TidyDrop.exe",
+      "csprojRelativePath": "TidyDrop\\src\\TidyDrop.App\\TidyDrop.App.csproj",
+      "iconRelativePath": "TidyDrop\\src\\TidyDrop.App\\Assets\\app_icon.ico",
+      "shortDescription": "Offline Downloads and folder organizer with dry-run previews, starter rule packs, duplicate finder, and 1-Click atomic Undo Journal.",
+      "tags": ["file-organizer", "downloads", "automation", "undo", "productivity", "offline"]
+    },
+    {
+      "appName": "QRBeam",
+      "displayName": "QRBeam",
+      "packageIdentifier": "Vietcodex.QRBeam",
+      "slug": "qrbeam",
+      "executable": "QRBeam.exe",
+      "csprojRelativePath": "QRBeam\\src\\QRBeam.App\\QRBeam.App.csproj",
+      "iconRelativePath": "QRBeam\\src\\QRBeam.App\\Assets\\app.ico",
+      "shortDescription": "Instant offline Wi-Fi QR phone-to-PC file transfer, clipboard beam, camera QR scanner, and SVG/PNG QR generator.",
+      "tags": ["qr", "file-transfer", "wifi", "lan", "mobile-to-pc", "offline"]
+    },
+    {
+      "appName": "DeskPulseLan",
+      "displayName": "DeskPulse LAN",
+      "packageIdentifier": "Vietcodex.DeskPulseLan",
+      "slug": "deskpulse-lan",
+      "executable": "DeskPulseLan.exe",
+      "csprojRelativePath": "DeskPulseLan\\src\\DeskPulseLan.App\\DeskPulseLan.App.csproj",
+      "iconRelativePath": "DeskPulseLan\\src\\DeskPulseLan.App\\Assets\\app.ico",
+      "shortDescription": "280 MB/s mutual-TLS encrypted local LAN file drop and password-safe 2-PC clipboard sync without cloud relays.",
+      "tags": ["lan", "file-transfer", "clipboard", "mtls", "local-network", "offline"]
+    },
+    {
+      "appName": "ShelfClip",
+      "displayName": "ShelfClip",
+      "packageIdentifier": "Vietcodex.ShelfClip",
+      "slug": "shelfclip",
+      "executable": "ShelfClip.exe",
+      "csprojRelativePath": "ShelfClip\\src\\ShelfClip.App\\ShelfClip.App.csproj",
+      "iconRelativePath": "",
+      "shortDescription": "Floating edge drag-and-drop file shelf and source-linked context clipboard manager for rapid multi-window Windows workflows.",
+      "tags": ["clipboard", "drag-drop", "shelf", "productivity", "windows", "offline"]
+    },
+    {
+      "appName": "IspAlibi",
+      "displayName": "IspAlibi",
+      "packageIdentifier": "Vietcodex.IspAlibi",
+      "slug": "ispalibi",
+      "executable": "IspAlibi.exe",
+      "csprojRelativePath": "IspAlibi\\src\\IspAlibi.App\\IspAlibi.App.csproj",
+      "iconRelativePath": "IspAlibi\\src\\IspAlibi.App\\Assets\\app.ico",
+      "shortDescription": "2-hop Router vs. ISP outage blackbox monitor isolating Wi-Fi vs. broadband faults with technician-ready PDF evidence reports.",
+      "tags": ["network", "ping", "isp", "outage", "diagnostics", "offline"]
+    },
+    {
+      "appName": "OledSentry",
+      "displayName": "OledSentry",
+      "packageIdentifier": "Vietcodex.OledSentry",
+      "slug": "oledsentry",
+      "executable": "OledSentry.exe",
+      "csprojRelativePath": "OledSentry\\src\\OledSentry.App\\OledSentry.App.csproj",
+      "iconRelativePath": "OledSentry\\src\\OledSentry.App\\Assets\\app.ico",
+      "shortDescription": "Per-monitor #000000 0-nit OLED burn-in guard, auto-hide taskbar/cursor shield, and DDC/CI hardware brightness dimmer.",
+      "tags": ["oled", "burn-in", "monitor", "ddc-ci", "display", "offline"]
     }
   ]
 }

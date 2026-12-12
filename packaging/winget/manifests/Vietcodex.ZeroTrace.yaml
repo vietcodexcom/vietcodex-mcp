@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.ZeroTrace
-PackageVersion: 1.1.0
+PackageVersion: 1.2.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
 PublisherSupportUrl: https://vietcodex.dev/zerotrace/
 Author: Vietcodex
-PackageName: ZeroTrace
+PackageName: 'ZeroTrace'
 PackageUrl: https://vietcodex.dev/zerotrace/
 License: Proprietary
 LicenseUrl: https://vietcodex.dev/pricing
-ShortDescription: Offline Office, PDF, and image metadata forensics X-Ray inspector, scrubber, corporate decoy stamper, and compliance certificate generator.
+ShortDescription: 'Offline Office, PDF, and image metadata forensics X-Ray inspector, scrubber, corporate decoy stamper, and compliance certificate generator.'
 Tags:
   - metadata
   - exif
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/ZeroTrace-Setup-v1.1.0-win-x64.exe
-    InstallerSha256: CC7FBEBFB5E6A9919D02223CB3EC1F660AB56C4F9D6F178E3FEB45EC79FD575C
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/ZeroTrace-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 00E597674B327F9CBED867D7E1F59AAEDD91F74DCBC50FC774E4148B3DC9E9C4
 ManifestType: singleton
 ManifestVersion: 1.6.0

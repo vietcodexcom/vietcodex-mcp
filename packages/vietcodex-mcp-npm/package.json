@@ -1,8 +1,8 @@
 {
   "name": "@vietcodex/mcp",
   "mcpName": "dev.vietcodex/mcp",
-  "version": "1.1.0",
-  "description": "Zero-dependency MCP wrapper for Vietcodex CLI (vcx) — 17 local Windows tools for PDF, bank ledgers, metadata forensics, blueprint takeoff, Office, print preflight, SVG brand kits, catalog photos, and offline OCR redaction.",
+  "version": "1.2.0",
+  "description": "Zero-dependency MCP wrapper for Vietcodex CLI (vcx) — 20 local Windows tools for PDF, bank ledgers, metadata forensics, blueprint takeoff, Whisper transcription, folder organizing, QR codes, Office, print preflight, SVG brand kits, catalog photos, and offline OCR redaction.",
   "license": "MIT",
   "homepage": "https://vietcodex.dev/mcp/",
   "repository": {

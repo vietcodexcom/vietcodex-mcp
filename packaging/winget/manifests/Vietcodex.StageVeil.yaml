@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.StageVeil
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/stageveil/
+Author: Vietcodex
+PackageName: 'StageVeil'
+PackageUrl: https://vietcodex.dev/stageveil/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: 'One-click On-Air screen-share privacy curtain and automatic chat/notification shield for clean demos and live meetings.'
+Tags:
+  - screen-share
+  - privacy
+  - meetings
+  - presentations
+  - curtain
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/StageVeil-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 0A26F77860CE52C3F9A01E0D7B68A12E424DD08D2CBC9ABE0FCBB13C7B146ABD
+ManifestType: singleton
+ManifestVersion: 1.6.0

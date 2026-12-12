@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.QRBeam
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/qrbeam/
+Author: Vietcodex
+PackageName: 'QRBeam'
+PackageUrl: https://vietcodex.dev/qrbeam/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: 'Instant offline Wi-Fi QR phone-to-PC file transfer, clipboard beam, camera QR scanner, and SVG/PNG QR generator.'
+Tags:
+  - qr
+  - file-transfer
+  - wifi
+  - lan
+  - mobile-to-pc
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/QRBeam-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 0CC844757ED8EAA395466AE8F9FEFB3FDF87E8AB5B1F017A2B4F9907CD072040
+ManifestType: singleton
+ManifestVersion: 1.6.0

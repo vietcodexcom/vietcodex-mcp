@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.DeckDiet
-PackageVersion: 1.1.0
+PackageVersion: 1.2.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
 PublisherSupportUrl: https://vietcodex.dev/deckdiet/
 Author: Vietcodex
-PackageName: DeckDiet
+PackageName: 'DeckDiet'
 PackageUrl: https://vietcodex.dev/deckdiet/
 License: Proprietary
 LicenseUrl: https://vietcodex.dev/pricing
-ShortDescription: Offline PowerPoint, Word, and Excel OpenXML X-Ray analyzer, media compressor, workbook severer, and ghost-font remapper.
+ShortDescription: 'Offline PowerPoint, Word, and Excel OpenXML X-Ray analyzer, media compressor, workbook severer, and ghost-font remapper.'
 Tags:
   - pptx
   - docx
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/DeckDiet-Setup-v1.1.0-win-x64.exe
-    InstallerSha256: BDA527D10521B768B06D384170C706B444A51E2697BC6F28B02550AFF42393D6
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/DeckDiet-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: A48ACC657F7F0CBBC156DD260692111F434A0FEC29C273054488A89B6DBC7C70
 ManifestType: singleton
 ManifestVersion: 1.6.0

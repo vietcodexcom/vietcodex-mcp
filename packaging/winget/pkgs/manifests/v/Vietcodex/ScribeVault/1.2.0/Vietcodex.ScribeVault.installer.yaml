@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.ScribeVault
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.ScribeVault_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/ScribeVault-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: 02532852916D22CBCB7FFF1CE7360284333143BA5B16BE642984CE918140D272
+ManifestType: installer
+ManifestVersion: 1.12.0

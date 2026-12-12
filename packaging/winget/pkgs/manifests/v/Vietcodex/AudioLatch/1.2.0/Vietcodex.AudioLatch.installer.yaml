@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.AudioLatch
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.AudioLatch_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/AudioLatch-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: BBC854A10203D689256CCF0411F035623D960004845E2DA58FC536DA1A88E65C
+ManifestType: installer
+ManifestVersion: 1.12.0

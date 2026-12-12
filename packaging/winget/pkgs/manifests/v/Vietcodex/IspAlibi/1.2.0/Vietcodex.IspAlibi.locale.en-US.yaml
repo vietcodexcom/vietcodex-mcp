@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.IspAlibi
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/ispalibi/
+PrivacyUrl: https://vietcodex.dev/ispalibi/privacy
+Author: Vietcodex
+PackageName: 'IspAlibi'
+PackageUrl: https://vietcodex.dev/ispalibi/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: '2-hop Router vs. ISP outage blackbox monitor isolating Wi-Fi vs. broadband faults with technician-ready PDF evidence reports.'
+Tags:
+- network
+- ping
+- isp
+- outage
+- diagnostics
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

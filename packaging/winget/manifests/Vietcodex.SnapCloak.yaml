@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.SnapCloak
-PackageVersion: 1.1.0
+PackageVersion: 1.2.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
 PublisherSupportUrl: https://vietcodex.dev/snapcloak/
 Author: Vietcodex
-PackageName: SnapCloak
+PackageName: 'SnapCloak'
 PackageUrl: https://vietcodex.dev/snapcloak/
 License: Proprietary
 LicenseUrl: https://vietcodex.dev/pricing
-ShortDescription: Offline screenshot beautifier and Windows OCR PII/API-key redactor with irreversible pixel redaction.
+ShortDescription: 'Offline screenshot beautifier and Windows OCR PII/API-key redactor with irreversible pixel redaction.'
 Tags:
   - screenshot
   - ocr
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/SnapCloak-Setup-v1.1.0-win-x64.exe
-    InstallerSha256: C618B1745BB9DFFA44CBF194E1498CE1B70A5FC4396A8363792FB571368F5A5F
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/SnapCloak-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 0FE588F1D59B18570D63B5B16C8E9FEFA6B53154A4F33284DA94FD6A7FE2F1F2
 ManifestType: singleton
 ManifestVersion: 1.6.0

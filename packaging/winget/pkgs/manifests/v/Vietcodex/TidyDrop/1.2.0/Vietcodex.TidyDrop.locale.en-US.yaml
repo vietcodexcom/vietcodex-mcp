@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.TidyDrop
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/tidydrop/
+PrivacyUrl: https://vietcodex.dev/tidydrop/privacy
+Author: Vietcodex
+PackageName: 'TidyDrop'
+PackageUrl: https://vietcodex.dev/tidydrop/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Offline Downloads and folder organizer with dry-run previews, starter rule packs, duplicate finder, and 1-Click atomic Undo Journal.'
+Tags:
+- file-organizer
+- downloads
+- automation
+- undo
+- productivity
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -5,9 +5,9 @@ Singleton manifest v1.6.0 definitions targeting public GitHub Releases on [`viet
 ## Included Manifests & Templates
 
 - `Vietcodex.Cli.yaml` — `Vietcodex.Cli` (`vcx.exe` portable zip, command alias `vcx`)
-- `app-manifest.yaml.template` — v1.6.0 singleton template for all 9 Direct GUI apps (`Scope: user` Inno Setup `.exe`, or portable `.zip` fallback when `ISCC.exe` is not installed)
-- `apps.catalog.json` — canonical package metadata catalog for `Vietcodex.Cli` and all 9 Direct GUI apps
-- `generate-winget-manifests.ps1` — populates `Vietcodex.Cli.yaml` and `manifests/Vietcodex.<App>.yaml` with exact uppercase SHA-256 checksums from `dist/v<Version>/SHA256SUMS.txt`
+- `app-manifest.yaml.template` — v1.6.0 singleton template for all 24 Direct GUI apps (`Scope: user` Inno Setup `.exe`, or portable `.zip` fallback when `ISCC.exe` is not installed)
+- `apps.catalog.json` — canonical package metadata catalog for `Vietcodex.Cli` and all 24 Direct GUI apps (23 Windows apps + `Vietcodex.Dock`)
+- `generate-winget-manifests.ps1` & `generate-winget-multifile.ps1` — populate singleton v1.6.0 and `microsoft/winget-pkgs` multi-file v1.12.0 manifests with exact uppercase SHA-256 checksums from `dist/v<Version>/SHA256SUMS.txt`
 
 ## Local Validation & Submission
 
@@ -21,7 +21,7 @@ winget validate --manifest packaging\winget\manifests\Vietcodex.BatesBinder.yaml
 To regenerate manifests after a full release build:
 
 ```powershell
-powershell -File packaging\winget\generate-winget-manifests.ps1 -Version "1.0.0"
+powershell -File packaging\winget\generate-winget-multifile.ps1 -Version "1.2.0"
 ```
 
 After publishing the GitHub Release via `scripts\publish-public-release.ps1 -Publish`, copy the validated manifests into a `microsoft/winget-pkgs` PR under `manifests/v/Vietcodex/<AppName>/<Version>/`.

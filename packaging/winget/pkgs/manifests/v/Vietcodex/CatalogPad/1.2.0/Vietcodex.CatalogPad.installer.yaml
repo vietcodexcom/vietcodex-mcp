@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.CatalogPad
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.CatalogPad_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/CatalogPad-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: B680ADEAC7DAEF7939A6ADE2E8E2C53632781DEDF0C630EDEB31EA10C79FDC50
+ManifestType: installer
+ManifestVersion: 1.12.0

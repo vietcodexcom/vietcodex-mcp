@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.QRBeam
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.QRBeam_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/QRBeam-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: 0CC844757ED8EAA395466AE8F9FEFB3FDF87E8AB5B1F017A2B4F9907CD072040
+ManifestType: installer
+ManifestVersion: 1.12.0

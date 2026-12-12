@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.DeckDiet
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.DeckDiet_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/DeckDiet-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: A48ACC657F7F0CBBC156DD260692111F434A0FEC29C273054488A89B6DBC7C70
+ManifestType: installer
+ManifestVersion: 1.12.0

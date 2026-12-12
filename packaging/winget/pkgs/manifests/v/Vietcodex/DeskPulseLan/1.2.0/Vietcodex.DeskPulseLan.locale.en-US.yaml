@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.DeskPulseLan
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/deskpulse-lan/
+PrivacyUrl: https://vietcodex.dev/deskpulse-lan/privacy
+Author: Vietcodex
+PackageName: 'DeskPulse LAN'
+PackageUrl: https://vietcodex.dev/deskpulse-lan/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: '280 MB/s mutual-TLS encrypted local LAN file drop and password-safe 2-PC clipboard sync without cloud relays.'
+Tags:
+- lan
+- file-transfer
+- clipboard
+- mtls
+- local-network
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

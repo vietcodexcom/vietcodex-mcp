@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.IspAlibi
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.IspAlibi_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/IspAlibi-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: 655C0BADB6983DB5C6A1D350A535827B7E40FBA12A7F92C3C180D4E1876707AD
+ManifestType: installer
+ManifestVersion: 1.12.0

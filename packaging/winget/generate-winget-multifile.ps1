@@ -1,10 +1,14 @@
 param(
-    [string]$Version = "1.0.0",
-    [string]$ReleaseDate = "2026-12-10",
+    [string]$Version = "1.2.0",
+    [string]$ReleaseDate = "",
     [string]$DistDir = ""
 )
 
 $ErrorActionPreference = "Stop"
+
+if ([string]::IsNullOrWhiteSpace($ReleaseDate)) {
+    $ReleaseDate = (Get-Date).ToString("yyyy-MM-dd")
+}
 
 $ScriptDir = $PSScriptRoot
 $RepoRoot = Split-Path -Parent (Split-Path -Parent $ScriptDir)
@@ -30,6 +34,11 @@ function Write-Lf([string]$Path, [string]$Text) {
     if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
     $norm = ($Text.Replace("`r`n", "`n").TrimEnd("`n")) + "`n"
     [System.IO.File]::WriteAllText($Path, $norm, $utf8NoBom)
+}
+
+function ConvertTo-YamlSingleQuoted([string]$Value) {
+    if ($null -eq $Value) { return "''" }
+    return "'" + $Value.Replace("'", "''") + "'"
 }
 
 $generatedDirs = @()
@@ -84,12 +93,12 @@ PublisherUrl: $($catalog.publisherUrl)
 PublisherSupportUrl: $($catalog.publisherUrl)/mcp/
 PrivacyUrl: $($catalog.publisherUrl)/privacy
 Author: $($catalog.publisher)
-PackageName: $($cli.packageName)
+PackageName: $(ConvertTo-YamlSingleQuoted $cli.packageName)
 PackageUrl: $($catalog.publisherUrl)/mcp/
 License: Proprietary
 LicenseUrl: $($catalog.publisherUrl)/pricing
 Copyright: Copyright (c) 2026 $($catalog.publisher)
-ShortDescription: $($cli.shortDescription)
+ShortDescription: $(ConvertTo-YamlSingleQuoted $cli.shortDescription)
 Moniker: $($cli.moniker)
 Tags:
 $cliTags
@@ -99,12 +108,13 @@ ManifestVersion: 1.12.0
 "@
 $generatedDirs += $cliDir
 
-# 2. All 9 Direct Inno Setup GUI apps
+# 2. All Direct Inno Setup GUI apps
 foreach ($app in $catalog.apps) {
     $setupExe = "{0}-Setup-v{1}-win-x64.exe" -f $app.appName, $Version
     $sha = $hashByAsset[$setupExe]
     if (-not $sha) { throw "Missing SHA256 for $setupExe" }
-    $appDir = Join-Path $OutRoot ("{0}\{1}" -f $app.appName, $Version)
+    $pkgShort = ($app.packageIdentifier -split '\.')[-1]
+    $appDir = Join-Path $OutRoot ("{0}\{1}" -f $pkgShort, $Version)
     $tags = ($app.tags | ForEach-Object { "- $_" }) -join "`n"
 
     Write-Lf (Join-Path $appDir "$($app.packageIdentifier).yaml") @"
@@ -149,12 +159,12 @@ PublisherUrl: $($catalog.publisherUrl)
 PublisherSupportUrl: $($catalog.publisherUrl)/$($app.slug)/
 PrivacyUrl: $($catalog.publisherUrl)/$($app.slug)/privacy
 Author: $($catalog.publisher)
-PackageName: $($app.displayName)
+PackageName: $(ConvertTo-YamlSingleQuoted $app.displayName)
 PackageUrl: $($catalog.publisherUrl)/$($app.slug)/
 License: Proprietary
 LicenseUrl: $($catalog.publisherUrl)/pricing
 Copyright: Copyright (c) 2026 $($catalog.publisher)
-ShortDescription: $($app.shortDescription)
+ShortDescription: $(ConvertTo-YamlSingleQuoted $app.shortDescription)
 Tags:
 $tags
 ReleaseNotesUrl: https://github.com/$($catalog.repo)/releases/tag/v$Version

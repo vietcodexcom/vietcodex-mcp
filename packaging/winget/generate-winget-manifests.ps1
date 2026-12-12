@@ -76,6 +76,11 @@ function Write-Utf8LfFile {
     [System.IO.File]::WriteAllText($Path, $normalized, $utf8NoBom)
 }
 
+function ConvertTo-YamlSingleQuoted([string]$Value) {
+    if ($null -eq $Value) { return "''" }
+    return "'" + $Value.Replace("'", "''") + "'"
+}
+
 # 1. Update Vietcodex.Cli.yaml
 $cli = $catalog.cli
 $cliHash = Get-AssetSha256Upper -AssetFileName $cli.assetName -Directory $DistDir -Cache $hashByAsset
@@ -93,11 +98,11 @@ Publisher: $($catalog.publisher)
 PublisherUrl: $($catalog.publisherUrl)
 PublisherSupportUrl: $($catalog.publisherUrl)/mcp/
 Author: $($catalog.publisher)
-PackageName: $($cli.packageName)
+PackageName: $(ConvertTo-YamlSingleQuoted $cli.packageName)
 PackageUrl: $($catalog.publisherUrl)/mcp/
 License: Proprietary
 LicenseUrl: $($catalog.publisherUrl)/pricing
-ShortDescription: $($cli.shortDescription)
+ShortDescription: $(ConvertTo-YamlSingleQuoted $cli.shortDescription)
 Moniker: $($cli.moniker)
 Tags:
 $cliTagsLines
@@ -167,8 +172,8 @@ foreach ($app in $catalog.apps) {
     $rendered = $rendered.Replace("{{PackageIdentifier}}", $app.packageIdentifier)
     $rendered = $rendered.Replace("{{Version}}", $Version)
     $rendered = $rendered.Replace("{{Slug}}", $app.slug)
-    $rendered = $rendered.Replace("{{DisplayName}}", $app.displayName)
-    $rendered = $rendered.Replace("{{ShortDescription}}", $app.shortDescription)
+    $rendered = $rendered.Replace("{{DisplayName}}", (ConvertTo-YamlSingleQuoted $app.displayName))
+    $rendered = $rendered.Replace("{{ShortDescription}}", (ConvertTo-YamlSingleQuoted $app.shortDescription))
     $rendered = $rendered.Replace("{{TagsYaml}}", $tagsYaml)
     $rendered = $rendered.Replace("{{InstallerBlock}}", $installerBlock)
 

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.OledSentry
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/oledsentry/
+Author: Vietcodex
+PackageName: 'OledSentry'
+PackageUrl: https://vietcodex.dev/oledsentry/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: 'Per-monitor #000000 0-nit OLED burn-in guard, auto-hide taskbar/cursor shield, and DDC/CI hardware brightness dimmer.'
+Tags:
+  - oled
+  - burn-in
+  - monitor
+  - ddc-ci
+  - display
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/OledSentry-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: D5E4B35CDD9A20BC5912A09641D261E961C1B2C527F8F461CBF8259C54F6D422
+ManifestType: singleton
+ManifestVersion: 1.6.0

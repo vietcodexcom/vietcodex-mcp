@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.QRBeam
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/qrbeam/
+PrivacyUrl: https://vietcodex.dev/qrbeam/privacy
+Author: Vietcodex
+PackageName: 'QRBeam'
+PackageUrl: https://vietcodex.dev/qrbeam/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Instant offline Wi-Fi QR phone-to-PC file transfer, clipboard beam, camera QR scanner, and SVG/PNG QR generator.'
+Tags:
+- qr
+- file-transfer
+- wifi
+- lan
+- mobile-to-pc
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.StageVeil
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.StageVeil_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/StageVeil-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: 0A26F77860CE52C3F9A01E0D7B68A12E424DD08D2CBC9ABE0FCBB13C7B146ABD
+ManifestType: installer
+ManifestVersion: 1.12.0

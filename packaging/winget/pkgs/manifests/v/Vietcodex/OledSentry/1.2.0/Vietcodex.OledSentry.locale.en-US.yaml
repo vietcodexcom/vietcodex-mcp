@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.OledSentry
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/oledsentry/
+PrivacyUrl: https://vietcodex.dev/oledsentry/privacy
+Author: Vietcodex
+PackageName: 'OledSentry'
+PackageUrl: https://vietcodex.dev/oledsentry/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Per-monitor #000000 0-nit OLED burn-in guard, auto-hide taskbar/cursor shield, and DDC/CI hardware brightness dimmer.'
+Tags:
+- oled
+- burn-in
+- monitor
+- ddc-ci
+- display
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

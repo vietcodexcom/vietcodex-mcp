@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.IspAlibi
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/ispalibi/
+Author: Vietcodex
+PackageName: 'IspAlibi'
+PackageUrl: https://vietcodex.dev/ispalibi/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: '2-hop Router vs. ISP outage blackbox monitor isolating Wi-Fi vs. broadband faults with technician-ready PDF evidence reports.'
+Tags:
+  - network
+  - ping
+  - isp
+  - outage
+  - diagnostics
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/IspAlibi-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 655C0BADB6983DB5C6A1D350A535827B7E40FBA12A7F92C3C180D4E1876707AD
+ManifestType: singleton
+ManifestVersion: 1.6.0

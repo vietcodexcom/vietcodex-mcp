@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.ScribeVault
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/scribevault/
+Author: Vietcodex
+PackageName: 'ScribeVault'
+PackageUrl: https://vietcodex.dev/scribevault/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: '100% offline local Whisper GGML audio and video transcription studio exporting clean .SRT, .VTT, .TXT, chaptered Markdown, and JSON.'
+Tags:
+  - whisper
+  - transcription
+  - subtitles
+  - srt
+  - meetings
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/ScribeVault-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 02532852916D22CBCB7FFF1CE7360284333143BA5B16BE642984CE918140D272
+ManifestType: singleton
+ManifestVersion: 1.6.0

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.TidyDrop
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/tidydrop/
+Author: Vietcodex
+PackageName: 'TidyDrop'
+PackageUrl: https://vietcodex.dev/tidydrop/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+ShortDescription: 'Offline Downloads and folder organizer with dry-run previews, starter rule packs, duplicate finder, and 1-Click atomic Undo Journal.'
+Tags:
+  - file-organizer
+  - downloads
+  - automation
+  - undo
+  - productivity
+  - offline
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/TidyDrop-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: 738B8D01A6BCF3E4E3DAE8B33DC2038829A54D38C86F336D967FE89704FCA6CC
+ManifestType: singleton
+ManifestVersion: 1.6.0

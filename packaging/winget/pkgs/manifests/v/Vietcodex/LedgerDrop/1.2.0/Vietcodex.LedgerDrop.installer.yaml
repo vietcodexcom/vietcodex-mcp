@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.LedgerDrop
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.LedgerDrop_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/LedgerDrop-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: 5B37AF33BED1F75AB2B3901666EA9B432414CB9F619B7C31C8B93E3E1CBEAF4F
+ManifestType: installer
+ManifestVersion: 1.12.0

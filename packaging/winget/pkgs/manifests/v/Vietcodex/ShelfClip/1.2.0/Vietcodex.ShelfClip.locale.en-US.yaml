@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.ShelfClip
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/shelfclip/
+PrivacyUrl: https://vietcodex.dev/shelfclip/privacy
+Author: Vietcodex
+PackageName: 'ShelfClip'
+PackageUrl: https://vietcodex.dev/shelfclip/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Floating edge drag-and-drop file shelf and source-linked context clipboard manager for rapid multi-window Windows workflows.'
+Tags:
+- clipboard
+- drag-drop
+- shelf
+- productivity
+- windows
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

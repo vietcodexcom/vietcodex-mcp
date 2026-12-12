@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.DeskPulseLan
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.DeskPulseLan_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/DeskPulseLan-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: A02DD6C501666758E2D80357E3911D0DB40B7DC787A1B282D8541591D1F90597
+ManifestType: installer
+ManifestVersion: 1.12.0

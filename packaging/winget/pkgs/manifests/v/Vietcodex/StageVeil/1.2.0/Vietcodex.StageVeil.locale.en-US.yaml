@@ -1,0 +1,27 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.StageVeil
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/stageveil/
+PrivacyUrl: https://vietcodex.dev/stageveil/privacy
+Author: Vietcodex
+PackageName: 'StageVeil'
+PackageUrl: https://vietcodex.dev/stageveil/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/pricing
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'One-click On-Air screen-share privacy curtain and automatic chat/notification shield for clean demos and live meetings.'
+Tags:
+- screen-share
+- privacy
+- meetings
+- presentations
+- curtain
+- offline
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.LogoKitDrop
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.LogoKitDrop_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/LogoKitDrop-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: D298F5A041923C9641E92D8B9FB6AD6358F44BEE659DADA130B43DA89B5CD4C9
+ManifestType: installer
+ManifestVersion: 1.12.0

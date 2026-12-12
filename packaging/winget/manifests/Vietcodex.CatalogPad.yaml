@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.CatalogPad
-PackageVersion: 1.1.0
+PackageVersion: 1.2.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
 PublisherSupportUrl: https://vietcodex.dev/catalogpad/
 Author: Vietcodex
-PackageName: CatalogPad
+PackageName: 'CatalogPad'
 PackageUrl: https://vietcodex.dev/catalogpad/
 License: Proprietary
 LicenseUrl: https://vietcodex.dev/pricing
-ShortDescription: Offline batch e-commerce product photo framing studio with marketplace presets, baseline alignment, and contact shadows.
+ShortDescription: 'Offline batch e-commerce product photo framing studio with marketplace presets, baseline alignment, and contact shadows.'
 Tags:
   - ecommerce
   - product-photos
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.1.0/CatalogPad-Setup-v1.1.0-win-x64.exe
-    InstallerSha256: 2C131A05FED46C2E5AEA6F3183179943CBA7F2D132D515E7754C87582BE0F14B
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/CatalogPad-Setup-v1.2.0-win-x64.exe
+    InstallerSha256: B680ADEAC7DAEF7939A6ADE2E8E2C53632781DEDF0C630EDEB31EA10C79FDC50
 ManifestType: singleton
 ManifestVersion: 1.6.0

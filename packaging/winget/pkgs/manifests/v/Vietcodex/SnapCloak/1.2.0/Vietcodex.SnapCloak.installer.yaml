@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.SnapCloak
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.SnapCloak_is1
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/SnapCloak-Setup-v1.2.0-win-x64.exe
+  InstallerSha256: 0FE588F1D59B18570D63B5B16C8E9FEFA6B53154A4F33284DA94FD6A7FE2F1F2
+ManifestType: installer
+ManifestVersion: 1.12.0
