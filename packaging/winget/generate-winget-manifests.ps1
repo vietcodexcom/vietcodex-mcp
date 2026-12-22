@@ -101,7 +101,7 @@ Author: $($catalog.publisher)
 PackageName: $(ConvertTo-YamlSingleQuoted $cli.packageName)
 PackageUrl: $($catalog.publisherUrl)/mcp/
 License: Proprietary
-LicenseUrl: $($catalog.publisherUrl)/pricing
+LicenseUrl: $($catalog.publisherUrl)/terms
 ShortDescription: $(ConvertTo-YamlSingleQuoted $cli.shortDescription)
 Moniker: $($cli.moniker)
 Tags:

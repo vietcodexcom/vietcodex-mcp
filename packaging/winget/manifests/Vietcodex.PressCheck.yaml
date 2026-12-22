@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.PressCheck
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'PressCheck'
 PackageUrl: https://vietcodex.dev/presscheck/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline print PDF preflight workbench for trim/bleed geometry, effective DPI, CMYK ink coverage, and font audits.'
 Tags:
   - pdf
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/PressCheck-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: 86C1FBB5F98556000F172976D4EB5F875A5558CD0C89A25B18F27EA6A3AAEBF2
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/PressCheck-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: B4F7BE94872A0FF84F96E5DB185875F828046E894DD78DC69ECD20EA4CD73EB9
 ManifestType: singleton
 ManifestVersion: 1.6.0

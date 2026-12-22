@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'TidyDrop'
 PackageUrl: https://vietcodex.dev/tidydrop/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Offline Downloads and folder organizer with dry-run previews, starter rule packs, duplicate finder, and 1-Click atomic Undo Journal.'
 Tags:

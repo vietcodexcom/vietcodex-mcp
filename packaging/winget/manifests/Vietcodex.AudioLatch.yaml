@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.AudioLatch
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'AudioLatch'
 PackageUrl: https://vietcodex.dev/audiolatch/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'WASAPI audio endpoint lock (<100 ms snap-back) and floating microphone mute HUD preventing Bluetooth/HDMI hijacks during calls.'
 Tags:
   - audio
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/AudioLatch-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: BBC854A10203D689256CCF0411F035623D960004845E2DA58FC536DA1A88E65C
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/AudioLatch-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 02E7DF475C55138E50F69B22103D46D90AB9432B0DCB3AAE9164216841BBDD99
 ManifestType: singleton
 ManifestVersion: 1.6.0

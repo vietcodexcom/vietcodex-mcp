@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.ZeroTrace
+PackageVersion: 1.2.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.ZeroTrace_is1
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/ZeroTrace-Setup-v1.2.1-win-x64.exe
+  InstallerSha256: 69417EF993CC893F07748405C8041EB2BAC4BB18422F386927E5FF8C5A4D0ED9
+ManifestType: installer
+ManifestVersion: 1.12.0

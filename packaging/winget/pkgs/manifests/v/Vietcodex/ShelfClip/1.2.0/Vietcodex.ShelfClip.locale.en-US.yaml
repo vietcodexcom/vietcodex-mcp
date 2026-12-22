@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'ShelfClip'
 PackageUrl: https://vietcodex.dev/shelfclip/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Floating edge drag-and-drop file shelf and source-linked context clipboard manager for rapid multi-window Windows workflows.'
 Tags:

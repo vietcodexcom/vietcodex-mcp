@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.Dock
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'Vietcodex Dock & FlowCanvas'
 PackageUrl: https://vietcodex.dev/dock/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline Windows 23-app launcher hub, VCX1 Ed25519 license vault, visual .vcxflow.json FlowCanvas builder, and Hazel-style Watched Folders automator.'
 Tags:
   - launcher
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/VietcodexDock-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: 1A2ABA7A346F56E9215C2887D45871333D54E577941F59FCA4E50234A16E6636
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/VietcodexDock-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 55D09A7B28E61F194C80952EF9675E1E2575B0AF69AEC359DBFB0E1B37AEC56C
 ManifestType: singleton
 ManifestVersion: 1.6.0

@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: Vietcodex CLI & Local MCP Server
 PackageUrl: https://vietcodex.dev/mcp/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: Offline-first CLI, .vcxflow pipeline runner, and 12-tool stdio MCP server for Windows document, print, design, and privacy workflows.
 Moniker: vcx

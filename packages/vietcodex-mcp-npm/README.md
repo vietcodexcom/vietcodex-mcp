@@ -118,4 +118,9 @@ Inspect [`vietcodexcom/vietcodex-mcp` on the Glama MCP Server Directory](https:/
 - **Vietcodex Dock & FlowCanvas (Desktop Hub):** [https://vietcodex.dev/dock/](https://vietcodex.dev/dock/)
 - **Direct Windows Installers & GitHub Releases (24 Direct Apps + `vcx`):** [https://github.com/vietcodexcom/vietcodex-mcp/releases](https://github.com/vietcodexcom/vietcodex-mcp/releases)
 - **Pro Suites & Offline `VCX1` Keys (One-Time, 0 Subscriptions):** [https://vietcodex.dev/pricing](https://vietcodex.dev/pricing)
+- **Terms & EULA (Proprietary `vcx.exe` & Desktop Apps):** [https://vietcodex.dev/terms](https://vietcodex.dev/terms)
+- **Privacy Policy & 30-Day Refund Guarantee:** [https://vietcodex.dev/privacy](https://vietcodex.dev/privacy) · [https://vietcodex.dev/refund](https://vietcodex.dev/refund)
+- **Third-Party Open-Source Notices (MIT, Apache-2.0, MPL-2.0/1.1, LGPL-2.1/3.0):** [https://vietcodex.dev/notices](https://vietcodex.dev/notices)
+
+> **Licensing & Non-Affiliation:** The `@vietcodex/mcp` Node.js launcher wrapper is MIT-licensed (`LICENSE`). The downloaded `vcx.exe` binary and desktop engines are proprietary Vietcodex software distributed with `EULA.txt` and `THIRD_PARTY_NOTICES.txt`. Third-party platform and file-format names are trademarks of their respective owners; Vietcodex is independent and not affiliated with them.
   - Activate Pro once via `vcx auth activate <YOUR_VCX1_KEY>`, Vietcodex Dock, or inside any of the 23 Direct Windows GUI apps.

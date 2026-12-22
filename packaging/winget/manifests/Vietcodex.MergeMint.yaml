@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.MergeMint
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'MergeMint'
 PackageUrl: https://vietcodex.dev/mergemint/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline Excel & CSV to individual Word (.docx) and per-recipient password-encrypted PDF mail merge studio.'
 Tags:
   - mail-merge
@@ -22,7 +22,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/MergeMint-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: D1B733F771B84522678799C2512A1BE783060D3D14F20AC37E38162E95FD5FDD
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/MergeMint-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: D929394E74EF39DB37D6B04F097416217B739AB41087301ED5AE93A722B2CEC6
 ManifestType: singleton
 ManifestVersion: 1.6.0

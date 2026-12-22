@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: MailHarvest
 PackageUrl: https://vietcodex.dev/mailharvest/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: Offline bulk .MSG, .EML, and .MBOX email attachment extractor with signature junk filter and Excel audit ledger.
 Tags:

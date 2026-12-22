@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.CleanPdfDesk
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'CleanPDF Desk'
 PackageUrl: https://vietcodex.dev/cleanpdf-desk/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline PDF workbench to merge, split, organize, compress, sign, and password lock/unlock documents with zero cloud uploads.'
 Tags:
   - pdf
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/CleanPdfDesk-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: AA9FDF8E2A31E51650FD69CA0BF45EA05530F500A4FEF667AC029C9A81E26ABE
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/CleanPdfDesk-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 725DBF9A2D25BADB46BAEB3410F520595B63A1299646EB68980701040C82D4A2
 ManifestType: singleton
 ManifestVersion: 1.6.0

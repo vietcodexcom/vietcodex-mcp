@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.SlimDrop
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'SlimDrop'
 PackageUrl: https://vietcodex.dev/slimdrop/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline batch image, HEIC, WebP, PNG, JPEG, and PDF compressor with metadata stripping and non-destructive output.'
 Tags:
   - compression
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/SlimDrop-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: 5A5A9A89BEF8303451B4E2D81355DEC7EDED969ACCC59B85BF51AD8D523C7C29
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/SlimDrop-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: D9F486B81DCD02BE103146878306B6DA2448D805614B864198784E7A4B7D9AFB
 ManifestType: singleton
 ManifestVersion: 1.6.0

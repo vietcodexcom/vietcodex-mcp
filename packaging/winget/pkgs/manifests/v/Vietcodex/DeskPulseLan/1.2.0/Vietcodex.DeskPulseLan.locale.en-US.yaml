@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'DeskPulse LAN'
 PackageUrl: https://vietcodex.dev/deskpulse-lan/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: '280 MB/s mutual-TLS encrypted local LAN file drop and password-safe 2-PC clipboard sync without cloud relays.'
 Tags:

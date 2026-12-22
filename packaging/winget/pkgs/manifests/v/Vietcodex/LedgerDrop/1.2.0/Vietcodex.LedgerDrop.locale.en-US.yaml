@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'LedgerDrop'
 PackageUrl: https://vietcodex.dev/ledgerdrop/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Offline bank statement and invoice PDF/image to Excel/CSV ledger extractor with mathematical balance reconciliation.'
 Tags:

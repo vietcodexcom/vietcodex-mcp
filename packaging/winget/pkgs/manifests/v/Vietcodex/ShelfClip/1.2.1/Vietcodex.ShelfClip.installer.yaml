@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.ShelfClip
+PackageVersion: 1.2.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.ShelfClip_is1
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/ShelfClip-Setup-v1.2.1-win-x64.exe
+  InstallerSha256: 554CD4136A92A0CEE0B54A415D3917748B3CE33E3D82803FE42B3F74969A482A
+ManifestType: installer
+ManifestVersion: 1.12.0

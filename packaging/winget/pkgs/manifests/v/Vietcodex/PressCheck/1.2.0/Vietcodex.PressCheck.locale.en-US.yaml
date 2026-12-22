@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'PressCheck'
 PackageUrl: https://vietcodex.dev/presscheck/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Offline print PDF preflight workbench for trim/bleed geometry, effective DPI, CMYK ink coverage, and font audits.'
 Tags:

@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.MailHarvest
+PackageVersion: 1.2.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.MailHarvest_is1
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/MailHarvest-Setup-v1.2.1-win-x64.exe
+  InstallerSha256: 3B3244D2150E0A677E05326B37ACDAC853B5452460A1A469846336D03211DFB0
+ManifestType: installer
+ManifestVersion: 1.12.0

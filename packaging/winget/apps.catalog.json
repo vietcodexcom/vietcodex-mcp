@@ -50,7 +50,7 @@
       "executable": "DeckDiet.exe",
       "csprojRelativePath": "DeckDiet\\src\\DeckDiet.App\\DeckDiet.App.csproj",
       "iconRelativePath": "DeckDiet\\src\\DeckDiet.App\\Assets\\app.ico",
-      "shortDescription": "Offline PowerPoint, Word, and Excel OpenXML X-Ray analyzer, media compressor, workbook severer, and ghost-font remapper.",
+      "shortDescription": "Offline PPTX, DOCX, and XLSX OpenXML X-Ray analyzer, media compressor, workbook severer, and ghost-font remapper.",
       "tags": ["pptx", "docx", "xlsx", "compression", "openxml", "offline"]
     },
     {
@@ -95,7 +95,7 @@
       "csprojRelativePath": "CatalogPad\\src\\CatalogPad.App\\CatalogPad.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "Offline batch e-commerce product photo framing studio with marketplace presets, baseline alignment, and contact shadows.",
-      "tags": ["ecommerce", "product-photos", "amazon", "shopify", "webp", "offline"]
+      "tags": ["ecommerce", "product-photos", "marketplace", "catalog", "webp", "offline"]
     },
     {
       "appName": "SlimDrop",
@@ -183,8 +183,8 @@
       "executable": "GhostPrompt.exe",
       "csprojRelativePath": "GhostPrompt\\src\\GhostPrompt.App\\GhostPrompt.App.csproj",
       "iconRelativePath": "GhostPrompt\\src\\GhostPrompt.App\\Assets\\Images\\app.ico",
-      "shortDescription": "Capture-invisible Windows desktop teleprompter and presenter notes overlay hidden from Zoom, Teams, Meet, and OBS screen capture.",
-      "tags": ["teleprompter", "zoom", "obs", "presentation", "privacy", "offline"]
+      "shortDescription": "Capture-invisible Windows desktop teleprompter and presenter notes overlay hidden from video-call and screen-capture apps.",
+      "tags": ["teleprompter", "meetings", "screen-share", "presentation", "privacy", "offline"]
     },
     {
       "appName": "StageVeil",
@@ -284,6 +284,17 @@
       "iconRelativePath": "OledSentry\\src\\OledSentry.App\\Assets\\app.ico",
       "shortDescription": "Per-monitor #000000 0-nit OLED burn-in guard, auto-hide taskbar/cursor shield, and DDC/CI hardware brightness dimmer.",
       "tags": ["oled", "burn-in", "monitor", "ddc-ci", "display", "offline"]
+    },
+    {
+      "appName": "PantryGuard",
+      "displayName": "PantryGuard",
+      "packageIdentifier": "Vietcodex.PantryGuard",
+      "slug": "pantryguard",
+      "executable": "PantryGuard.exe",
+      "csprojRelativePath": "PantryGuard\\src\\PantryGuard.App\\PantryGuard.App.csproj",
+      "iconRelativePath": "PantryGuard\\src\\PantryGuard.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Offline F&B back-office anti-loss hub with multi-level Recipe Food Cost %, POS stock variance reconciliation, HACCP prep labels, and bundled Android Staff companion.",
+      "tags": ["fnb", "restaurant", "cafe", "food-cost", "haccp", "inventory", "offline"]
     }
   ]
 }

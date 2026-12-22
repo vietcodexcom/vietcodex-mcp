@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'SlimDrop'
 PackageUrl: https://vietcodex.dev/slimdrop/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Offline batch image, HEIC, WebP, PNG, JPEG, and PDF compressor with metadata stripping and non-destructive output.'
 Tags:

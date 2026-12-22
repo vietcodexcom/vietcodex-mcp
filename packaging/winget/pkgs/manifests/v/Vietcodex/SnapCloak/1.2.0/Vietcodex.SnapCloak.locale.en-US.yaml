@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'SnapCloak'
 PackageUrl: https://vietcodex.dev/snapcloak/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Offline screenshot beautifier and Windows OCR PII/API-key redactor with irreversible pixel redaction.'
 Tags:

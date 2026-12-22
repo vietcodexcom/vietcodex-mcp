@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'QRBeam'
 PackageUrl: https://vietcodex.dev/qrbeam/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Instant offline Wi-Fi QR phone-to-PC file transfer, clipboard beam, camera QR scanner, and SVG/PNG QR generator.'
 Tags:

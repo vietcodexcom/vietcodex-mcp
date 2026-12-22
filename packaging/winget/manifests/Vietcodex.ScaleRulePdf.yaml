@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.ScaleRulePdf
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'ScaleRule PDF'
 PackageUrl: https://vietcodex.dev/scalerule-pdf/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline architectural PDF blueprint scale calibration, magnetic vector takeoff, live-formula Excel BOQ, and marked-up PDF exporter.'
 Tags:
   - takeoff
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/ScaleRulePdf-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: 3636C3CD030B2F6E251DA76D531B3507640B73A352A37C2882E1707595C3C780
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/ScaleRulePdf-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 59DE11DD6F335641D6581CA2F239D7C536042F4E30AD22D3201AFDCF7250CDED
 ManifestType: singleton
 ManifestVersion: 1.6.0

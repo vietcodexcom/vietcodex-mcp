@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'IspAlibi'
 PackageUrl: https://vietcodex.dev/ispalibi/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: '2-hop Router vs. ISP outage blackbox monitor isolating Wi-Fi vs. broadband faults with technician-ready PDF evidence reports.'
 Tags:

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.LogoKitDrop
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'LogoKit Drop'
 PackageUrl: https://vietcodex.dev/logokit-drop/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline SVG brand deliverable foundry generating multi-colorway logo kits, social avatars, favicons, and Brand Guidelines PDFs.'
 Tags:
   - svg
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/LogoKitDrop-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: D298F5A041923C9641E92D8B9FB6AD6358F44BEE659DADA130B43DA89B5CD4C9
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/LogoKitDrop-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 51F28B4E4C85295A2097A560CDA022AA279DA2EDFBDAC0B1CC9D74D741A5FE45
 ManifestType: singleton
 ManifestVersion: 1.6.0

@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.CleanPdfDesk
+PackageVersion: 1.2.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.CleanPdfDesk_is1
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/CleanPdfDesk-Setup-v1.2.1-win-x64.exe
+  InstallerSha256: 725DBF9A2D25BADB46BAEB3410F520595B63A1299646EB68980701040C82D4A2
+ManifestType: installer
+ManifestVersion: 1.12.0

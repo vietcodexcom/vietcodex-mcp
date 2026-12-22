@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: {{DisplayName}}
 PackageUrl: https://vietcodex.dev/{{Slug}}/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: {{ShortDescription}}
 Tags:
 {{TagsYaml}}

@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'AudioLatch'
 PackageUrl: https://vietcodex.dev/audiolatch/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'WASAPI audio endpoint lock (<100 ms snap-back) and floating microphone mute HUD preventing Bluetooth/HDMI hijacks during calls.'
 Tags:

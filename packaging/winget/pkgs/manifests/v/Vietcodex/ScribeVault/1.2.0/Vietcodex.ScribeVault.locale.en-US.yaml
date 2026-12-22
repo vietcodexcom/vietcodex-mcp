@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'ScribeVault'
 PackageUrl: https://vietcodex.dev/scribevault/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: '100% offline local Whisper GGML audio and video transcription studio exporting clean .SRT, .VTT, .TXT, chaptered Markdown, and JSON.'
 Tags:

@@ -96,7 +96,7 @@ Author: $($catalog.publisher)
 PackageName: $(ConvertTo-YamlSingleQuoted $cli.packageName)
 PackageUrl: $($catalog.publisherUrl)/mcp/
 License: Proprietary
-LicenseUrl: $($catalog.publisherUrl)/pricing
+LicenseUrl: $($catalog.publisherUrl)/terms
 Copyright: Copyright (c) 2026 $($catalog.publisher)
 ShortDescription: $(ConvertTo-YamlSingleQuoted $cli.shortDescription)
 Moniker: $($cli.moniker)
@@ -112,7 +112,10 @@ $generatedDirs += $cliDir
 foreach ($app in $catalog.apps) {
     $setupExe = "{0}-Setup-v{1}-win-x64.exe" -f $app.appName, $Version
     $sha = $hashByAsset[$setupExe]
-    if (-not $sha) { throw "Missing SHA256 for $setupExe" }
+    if (-not $sha) {
+        Write-Output "[winget-multifile] Skipping unbuilt app '$($app.appName)' ($setupExe not in SHA256SUMS.txt)"
+        continue
+    }
     $pkgShort = ($app.packageIdentifier -split '\.')[-1]
     $appDir = Join-Path $OutRoot ("{0}\{1}" -f $pkgShort, $Version)
     $tags = ($app.tags | ForEach-Object { "- $_" }) -join "`n"
@@ -162,7 +165,7 @@ Author: $($catalog.publisher)
 PackageName: $(ConvertTo-YamlSingleQuoted $app.displayName)
 PackageUrl: $($catalog.publisherUrl)/$($app.slug)/
 License: Proprietary
-LicenseUrl: $($catalog.publisherUrl)/pricing
+LicenseUrl: $($catalog.publisherUrl)/terms
 Copyright: Copyright (c) 2026 $($catalog.publisher)
 ShortDescription: $(ConvertTo-YamlSingleQuoted $app.shortDescription)
 Tags:

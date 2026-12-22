@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.GhostPrompt
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,12 +10,12 @@ Author: Vietcodex
 PackageName: 'GhostPrompt'
 PackageUrl: https://vietcodex.dev/ghostprompt/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
-ShortDescription: 'Capture-invisible Windows desktop teleprompter and presenter notes overlay hidden from Zoom, Teams, Meet, and OBS screen capture.'
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: 'Capture-invisible Windows desktop teleprompter and presenter notes overlay hidden from video-call and screen-capture apps.'
 Tags:
   - teleprompter
-  - zoom
-  - obs
+  - meetings
+  - screen-share
   - presentation
   - privacy
   - offline
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/GhostPrompt-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: 2C1BF9B9BA7672870125C37939DFB5CCF20DA9E3C28DB3559748CAC20D6EB184
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/GhostPrompt-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 20C9E8DEA5EF8986C506E0AF677AD4302BE9B71E5095E6763159A63E82E893B8
 ManifestType: singleton
 ManifestVersion: 1.6.0

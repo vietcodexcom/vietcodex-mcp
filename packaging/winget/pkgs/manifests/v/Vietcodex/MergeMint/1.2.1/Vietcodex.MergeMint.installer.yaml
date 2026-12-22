@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.MergeMint
+PackageVersion: 1.2.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.MergeMint_is1
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/MergeMint-Setup-v1.2.1-win-x64.exe
+  InstallerSha256: D929394E74EF39DB37D6B04F097416217B739AB41087301ED5AE93A722B2CEC6
+ManifestType: installer
+ManifestVersion: 1.12.0

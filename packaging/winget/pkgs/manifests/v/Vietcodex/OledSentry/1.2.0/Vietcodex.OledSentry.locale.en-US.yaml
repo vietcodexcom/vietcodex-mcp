@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'OledSentry'
 PackageUrl: https://vietcodex.dev/oledsentry/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Per-monitor #000000 0-nit OLED burn-in guard, auto-hide taskbar/cursor shield, and DDC/CI hardware brightness dimmer.'
 Tags:

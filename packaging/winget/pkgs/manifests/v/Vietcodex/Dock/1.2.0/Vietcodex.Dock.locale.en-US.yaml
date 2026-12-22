@@ -12,7 +12,7 @@ Author: Vietcodex
 PackageName: 'Vietcodex Dock & FlowCanvas'
 PackageUrl: https://vietcodex.dev/dock/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 Copyright: Copyright (c) 2026 Vietcodex
 ShortDescription: 'Offline Windows 23-app launcher hub, VCX1 Ed25519 license vault, visual .vcxflow.json FlowCanvas builder, and Hazel-style Watched Folders automator.'
 Tags:

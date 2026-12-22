@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.DeskPulseLan
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'DeskPulse LAN'
 PackageUrl: https://vietcodex.dev/deskpulse-lan/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: '280 MB/s mutual-TLS encrypted local LAN file drop and password-safe 2-PC clipboard sync without cloud relays.'
 Tags:
   - lan
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/DeskPulseLan-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: A02DD6C501666758E2D80357E3911D0DB40B7DC787A1B282D8541591D1F90597
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/DeskPulseLan-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 8D4C214F6AE14A3D638353F57D576751782774C61A7AEC790EE8A2F08C7A204D
 ManifestType: singleton
 ManifestVersion: 1.6.0

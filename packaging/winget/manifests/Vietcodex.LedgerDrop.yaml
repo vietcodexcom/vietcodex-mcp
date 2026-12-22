@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.LedgerDrop
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'LedgerDrop'
 PackageUrl: https://vietcodex.dev/ledgerdrop/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline bank statement and invoice PDF/image to Excel/CSV ledger extractor with mathematical balance reconciliation.'
 Tags:
   - bank-statement
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/LedgerDrop-Setup-v1.2.0-win-x64.exe
-    InstallerSha256: 5B37AF33BED1F75AB2B3901666EA9B432414CB9F619B7C31C8B93E3E1CBEAF4F
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/LedgerDrop-Setup-v1.2.1-win-x64.exe
+    InstallerSha256: 4814B308A2A88AFDE6C4EEAB4F0EBBD111326DAA00627FF6EA3E04FE221A6DE4
 ManifestType: singleton
 ManifestVersion: 1.6.0

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.Cli
-PackageVersion: 1.2.0
+PackageVersion: 1.2.1
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -10,7 +10,7 @@ Author: Vietcodex
 PackageName: 'Vietcodex CLI & Local MCP Server'
 PackageUrl: https://vietcodex.dev/mcp/
 License: Proprietary
-LicenseUrl: https://vietcodex.dev/pricing
+LicenseUrl: https://vietcodex.dev/terms
 ShortDescription: 'Offline-first CLI, .vcxflow pipeline runner, and 20-tool stdio MCP server for Windows document, finance, PDF, CAD takeoff, transcription, folder sorting, QR, print, design, and privacy workflows.'
 Moniker: vcx
 Tags:
@@ -27,7 +27,7 @@ Installers:
     NestedInstallerFiles:
       - RelativeFilePath: vcx.exe
         PortableCommandAlias: vcx
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.0/vcx-win-x64.zip
-    InstallerSha256: 798792DFAC732354B589F4E7E0C28B46DB622307622835FF43D3D59E4672ED05
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/vcx-win-x64.zip
+    InstallerSha256: 3C55E0CC797C6BEBA538A0C2D387A17905078C633B2844C8628BC071F68691DB
 ManifestType: singleton
 ManifestVersion: 1.6.0
