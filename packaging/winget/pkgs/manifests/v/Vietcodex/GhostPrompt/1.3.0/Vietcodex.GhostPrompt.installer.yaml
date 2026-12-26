@@ -1,0 +1,16 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.GhostPrompt
+PackageVersion: 1.3.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: Vietcodex.GhostPrompt_is1
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/GhostPrompt-Setup-v1.3.0-win-x64.exe
+  InstallerSha256: 454D562E7FEFF1AEB41FD62C3C5BCD5DC998888015A4F6FF9AF1A114F4A70106
+ManifestType: installer
+ManifestVersion: 1.12.0

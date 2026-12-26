@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.ReelHash
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/reelhash/
+PrivacyUrl: https://vietcodex.dev/reelhash/privacy
+Author: Vietcodex
+PackageName: 'ReelHash'
+PackageUrl: https://vietcodex.dev/reelhash/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: '100% offline Windows 10/11 Liquid Glass DIT workstation: read SD/CFexpress/SSD camera cards strictly read-only once, copy in parallel to 2-4+ RAID/SSD.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

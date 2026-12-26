@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.QRBeam
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/QRBeam-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 7BCA85DC36EC7D08E5091F2D0DBE378D8BBAAE75A7C13076676F36B89FFB914B
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/QRBeam-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: BF6E4D465249D35CCDD5E7678CECE3490CE246FDE3A217271D947AED2DD770BA
 ManifestType: singleton
 ManifestVersion: 1.6.0

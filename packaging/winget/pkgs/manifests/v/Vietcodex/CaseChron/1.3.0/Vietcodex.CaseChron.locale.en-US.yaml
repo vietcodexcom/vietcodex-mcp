@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.CaseChron
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/casechron/
+PrivacyUrl: https://vietcodex.dev/casechron/privacy
+Author: Vietcodex
+PackageName: 'CaseChron'
+PackageUrl: https://vietcodex.dev/casechron/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace $35–$350/mo CROSStrax, TrackOps & Casefleet subscriptions with 100% offline Windows 10/11 case chronology, local intake SHA-256 evidence hashing.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

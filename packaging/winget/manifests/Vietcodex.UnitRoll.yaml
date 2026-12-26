@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.UnitRoll
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/unitroll/
+Author: Vietcodex
+PackageName: 'UnitRoll'
+PackageUrl: https://vietcodex.dev/unitroll/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: '100% offline Windows 10/11 Liquid Glass self-storage, RV/boat yard, container lot & marina slip visual unit map, monthly rent roll, move-in proration.'
+Tags:
+  - windows
+  - offline
+  - desktop
+  - utility
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/UnitRoll-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 16EB5EBA9F1A78F62701494B72A3E3FCB96C3C149A115BBAF6AD6AE70C970E4D
+ManifestType: singleton
+ManifestVersion: 1.6.0

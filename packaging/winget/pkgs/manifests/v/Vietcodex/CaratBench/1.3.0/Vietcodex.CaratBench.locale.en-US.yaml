@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.CaratBench
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/caratbench/
+PrivacyUrl: https://vietcodex.dev/caratbench/privacy
+Author: Vietcodex
+PackageName: 'CaratBench'
+PackageUrl: https://vietcodex.dev/caratbench/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace CaratIQ ($350–$1,000/mo), Jewel360 ($199/mo), The Edge ($3,500+) & Jewelry Shopkeeper ($3,195) with a 100% offline Windows 10/11 Liquid Glass.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

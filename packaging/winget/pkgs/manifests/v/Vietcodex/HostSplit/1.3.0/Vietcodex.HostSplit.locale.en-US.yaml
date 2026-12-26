@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.HostSplit
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/hostsplit/
+PrivacyUrl: https://vietcodex.dev/hostsplit/privacy
+Author: Vietcodex
+PackageName: 'HostSplit'
+PackageUrl: https://vietcodex.dev/hostsplit/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace $4,200+/yr cloud PMS subscriptions (Guesty, OwnerRez, Clearing) with a 100% offline Windows 10/11 Liquid Glass co-host ledger: unify Airbnb, Vrbo.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

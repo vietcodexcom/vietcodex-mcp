@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.ScaleRulePdf
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/ScaleRulePdf-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 59DE11DD6F335641D6581CA2F239D7C536042F4E30AD22D3201AFDCF7250CDED
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/ScaleRulePdf-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 328D5B937F60B75BFDE408AD9BBE1DA6BD16B7C2B1116981B9A1007F33030C16
 ManifestType: singleton
 ManifestVersion: 1.6.0

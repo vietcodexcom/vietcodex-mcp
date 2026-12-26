@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.RackRunbook
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/rackrunbook/
+PrivacyUrl: https://vietcodex.dev/rackrunbook/privacy
+Author: Vietcodex
+PackageName: 'RackRunbook'
+PackageUrl: https://vietcodex.dev/rackrunbook/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace $1,740+/yr 3-year IT Glue contracts and $324/yr Hudu subscriptions on Windows 10/11. 100% offline AES-256-GCM multi-client IT asset vault.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

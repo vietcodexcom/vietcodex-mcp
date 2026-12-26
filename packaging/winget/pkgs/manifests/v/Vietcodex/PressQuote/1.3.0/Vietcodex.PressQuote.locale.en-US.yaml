@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.PressQuote
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/pressquote/
+PrivacyUrl: https://vietcodex.dev/pressquote/privacy
+Author: Vietcodex
+PackageName: 'PressQuote'
+PackageUrl: https://vietcodex.dev/pressquote/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace $149–$399/mo Printavo & ShopVOX with a 100% offline Windows 10/11 Liquid Glass screen print, embroidery (.DST/.PES/.JEF/.EXP) stitch counter & DTF.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

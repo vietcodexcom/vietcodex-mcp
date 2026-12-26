@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.CleanPdfDesk
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/CleanPdfDesk-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 725DBF9A2D25BADB46BAEB3410F520595B63A1299646EB68980701040C82D4A2
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/CleanPdfDesk-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 2BC90CF3DC0C62F5294B889F0757DE2C054CAF6905B084313320C921DB7474B2
 ManifestType: singleton
 ManifestVersion: 1.6.0

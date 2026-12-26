@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.SnapCloak
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/SnapCloak-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: D176763470D9D60122E315FBC63591091F755DC2BF9F8BF8B4BE68778E9EABC9
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/SnapCloak-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: CE5CCB2E811CB864FF817C26B4296E0328AB254B8DF68493FB01CBE05C2525B0
 ManifestType: singleton
 ManifestVersion: 1.6.0

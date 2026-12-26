@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.DeskPulseLan
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/DeskPulseLan-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 8D4C214F6AE14A3D638353F57D576751782774C61A7AEC790EE8A2F08C7A204D
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/DeskPulseLan-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 781E4BA929308DC466AEC55D5470E40987A40D576FBCE3CAFAD548E6038A0375
 ManifestType: singleton
 ManifestVersion: 1.6.0

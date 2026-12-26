@@ -29,7 +29,14 @@
       "csprojRelativePath": "MailHarvest\\src\\MailHarvest.App\\MailHarvest.App.csproj",
       "iconRelativePath": "MailHarvest\\src\\MailHarvest.App\\Assets\\app.ico",
       "shortDescription": "Offline bulk .MSG, .EML, and .MBOX email attachment extractor with signature junk filter and Excel audit ledger.",
-      "tags": ["email", "msg", "eml", "mbox", "attachments", "offline"]
+      "tags": [
+        "email",
+        "msg",
+        "eml",
+        "mbox",
+        "attachments",
+        "offline"
+      ]
     },
     {
       "appName": "MergeMint",
@@ -40,7 +47,13 @@
       "csprojRelativePath": "MergeMint\\src\\MergeMint.App\\MergeMint.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "Offline Excel & CSV to individual Word (.docx) and per-recipient password-encrypted PDF mail merge studio.",
-      "tags": ["mail-merge", "docx", "pdf", "xlsx", "offline"]
+      "tags": [
+        "mail-merge",
+        "docx",
+        "pdf",
+        "xlsx",
+        "offline"
+      ]
     },
     {
       "appName": "DeckDiet",
@@ -51,7 +64,14 @@
       "csprojRelativePath": "DeckDiet\\src\\DeckDiet.App\\DeckDiet.App.csproj",
       "iconRelativePath": "DeckDiet\\src\\DeckDiet.App\\Assets\\app.ico",
       "shortDescription": "Offline PPTX, DOCX, and XLSX OpenXML X-Ray analyzer, media compressor, workbook severer, and ghost-font remapper.",
-      "tags": ["pptx", "docx", "xlsx", "compression", "openxml", "offline"]
+      "tags": [
+        "pptx",
+        "docx",
+        "xlsx",
+        "compression",
+        "openxml",
+        "offline"
+      ]
     },
     {
       "appName": "BatesBinder",
@@ -62,7 +82,14 @@
       "csprojRelativePath": "BatesBinder\\src\\BatesBinder.App\\BatesBinder.App.csproj",
       "iconRelativePath": "BatesBinder\\src\\BatesBinder.App\\Assets\\app.ico",
       "shortDescription": "Offline legal exhibit and tender PDF dossier compiler with Safe-Shrink Bates stamping and clickable Table of Contents.",
-      "tags": ["pdf", "bates", "legal", "exhibits", "binder", "offline"]
+      "tags": [
+        "pdf",
+        "bates",
+        "legal",
+        "exhibits",
+        "binder",
+        "offline"
+      ]
     },
     {
       "appName": "PressCheck",
@@ -73,7 +100,14 @@
       "csprojRelativePath": "PressCheck\\src\\PressCheck.App\\PressCheck.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "Offline print PDF preflight workbench for trim/bleed geometry, effective DPI, CMYK ink coverage, and font audits.",
-      "tags": ["pdf", "preflight", "cmyk", "print", "bleed", "offline"]
+      "tags": [
+        "pdf",
+        "preflight",
+        "cmyk",
+        "print",
+        "bleed",
+        "offline"
+      ]
     },
     {
       "appName": "LogoKitDrop",
@@ -84,7 +118,14 @@
       "csprojRelativePath": "LogoKitDrop\\src\\LogoKitDrop.App\\LogoKitDrop.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "Offline SVG brand deliverable foundry generating multi-colorway logo kits, social avatars, favicons, and Brand Guidelines PDFs.",
-      "tags": ["svg", "logo", "branding", "favicon", "pdf", "offline"]
+      "tags": [
+        "svg",
+        "logo",
+        "branding",
+        "favicon",
+        "pdf",
+        "offline"
+      ]
     },
     {
       "appName": "CatalogPad",
@@ -95,7 +136,14 @@
       "csprojRelativePath": "CatalogPad\\src\\CatalogPad.App\\CatalogPad.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "Offline batch e-commerce product photo framing studio with marketplace presets, baseline alignment, and contact shadows.",
-      "tags": ["ecommerce", "product-photos", "marketplace", "catalog", "webp", "offline"]
+      "tags": [
+        "ecommerce",
+        "product-photos",
+        "marketplace",
+        "catalog",
+        "webp",
+        "offline"
+      ]
     },
     {
       "appName": "SlimDrop",
@@ -106,7 +154,14 @@
       "csprojRelativePath": "SlimDrop\\src\\SlimDrop.App\\SlimDrop.App.csproj",
       "iconRelativePath": "SlimDrop\\src\\SlimDrop.App\\Assets\\Images\\app.ico",
       "shortDescription": "Offline batch image, HEIC, WebP, PNG, JPEG, and PDF compressor with metadata stripping and non-destructive output.",
-      "tags": ["compression", "heic", "webp", "pdf", "exif", "offline"]
+      "tags": [
+        "compression",
+        "heic",
+        "webp",
+        "pdf",
+        "exif",
+        "offline"
+      ]
     },
     {
       "appName": "SnapCloak",
@@ -117,7 +172,14 @@
       "csprojRelativePath": "SnapCloak\\src\\SnapCloak.App\\SnapCloak.App.csproj",
       "iconRelativePath": "SnapCloak\\src\\SnapCloak.App\\Assets\\Images\\app_icon.ico",
       "shortDescription": "Offline screenshot beautifier and Windows OCR PII/API-key redactor with irreversible pixel redaction.",
-      "tags": ["screenshot", "ocr", "redaction", "privacy", "pii", "offline"]
+      "tags": [
+        "screenshot",
+        "ocr",
+        "redaction",
+        "privacy",
+        "pii",
+        "offline"
+      ]
     },
     {
       "appName": "LedgerDrop",
@@ -128,7 +190,14 @@
       "csprojRelativePath": "LedgerDrop\\src\\LedgerDrop.App\\LedgerDrop.App.csproj",
       "iconRelativePath": "LedgerDrop\\src\\LedgerDrop.App\\Assets\\Icons\\app_icon.ico",
       "shortDescription": "Offline bank statement and invoice PDF/image to Excel/CSV ledger extractor with mathematical balance reconciliation.",
-      "tags": ["bank-statement", "pdf-to-excel", "accounting", "ledger", "ocr", "offline"]
+      "tags": [
+        "bank-statement",
+        "pdf-to-excel",
+        "accounting",
+        "ledger",
+        "ocr",
+        "offline"
+      ]
     },
     {
       "appName": "ZeroTrace",
@@ -139,7 +208,14 @@
       "csprojRelativePath": "ZeroTrace\\src\\ZeroTrace.App\\ZeroTrace.App.csproj",
       "iconRelativePath": "ZeroTrace\\src\\ZeroTrace.App\\Assets\\app.ico",
       "shortDescription": "Offline Office, PDF, and image metadata forensics X-Ray inspector, scrubber, corporate decoy stamper, and compliance certificate generator.",
-      "tags": ["metadata", "exif", "privacy", "forensics", "pdf", "offline"]
+      "tags": [
+        "metadata",
+        "exif",
+        "privacy",
+        "forensics",
+        "pdf",
+        "offline"
+      ]
     },
     {
       "appName": "CleanPdfDesk",
@@ -150,7 +226,14 @@
       "csprojRelativePath": "CleanPdfDesk\\src\\CleanPdfDesk.App\\CleanPdfDesk.App.csproj",
       "iconRelativePath": "CleanPdfDesk\\src\\CleanPdfDesk.App\\Assets\\Images\\app_icon.ico",
       "shortDescription": "Offline PDF workbench to merge, split, organize, compress, sign, and password lock/unlock documents with zero cloud uploads.",
-      "tags": ["pdf", "merge", "split", "compress", "encrypt", "offline"]
+      "tags": [
+        "pdf",
+        "merge",
+        "split",
+        "compress",
+        "encrypt",
+        "offline"
+      ]
     },
     {
       "appName": "ScaleRulePdf",
@@ -161,7 +244,14 @@
       "csprojRelativePath": "ScaleRulePdf\\src\\ScaleRulePdf.App\\ScaleRulePdf.App.csproj",
       "iconRelativePath": "ScaleRulePdf\\src\\ScaleRulePdf.App\\Assets\\app.ico",
       "shortDescription": "Offline architectural PDF blueprint scale calibration, magnetic vector takeoff, live-formula Excel BOQ, and marked-up PDF exporter.",
-      "tags": ["takeoff", "blueprint", "cad", "boq", "pdf", "offline"]
+      "tags": [
+        "takeoff",
+        "blueprint",
+        "cad",
+        "boq",
+        "pdf",
+        "offline"
+      ]
     },
     {
       "appName": "VietcodexDock",
@@ -173,7 +263,14 @@
       "iconRelativePath": "VietcodexPlatform\\src\\Vietcodex.Dock\\Assets\\app.ico",
       "bundleVcxCli": true,
       "shortDescription": "Offline Windows 23-app launcher hub, VCX1 Ed25519 license vault, visual .vcxflow.json FlowCanvas builder, and Hazel-style Watched Folders automator.",
-      "tags": ["launcher", "automation", "workflow", "mcp", "offline", "productivity"]
+      "tags": [
+        "launcher",
+        "automation",
+        "workflow",
+        "mcp",
+        "offline",
+        "productivity"
+      ]
     },
     {
       "appName": "GhostPrompt",
@@ -184,7 +281,14 @@
       "csprojRelativePath": "GhostPrompt\\src\\GhostPrompt.App\\GhostPrompt.App.csproj",
       "iconRelativePath": "GhostPrompt\\src\\GhostPrompt.App\\Assets\\Images\\app.ico",
       "shortDescription": "Capture-invisible Windows desktop teleprompter and presenter notes overlay hidden from video-call and screen-capture apps.",
-      "tags": ["teleprompter", "meetings", "screen-share", "presentation", "privacy", "offline"]
+      "tags": [
+        "teleprompter",
+        "meetings",
+        "screen-share",
+        "presentation",
+        "privacy",
+        "offline"
+      ]
     },
     {
       "appName": "StageVeil",
@@ -195,7 +299,14 @@
       "csprojRelativePath": "StageVeil\\src\\StageVeil.App\\StageVeil.App.csproj",
       "iconRelativePath": "StageVeil\\src\\StageVeil.App\\Assets\\app.ico",
       "shortDescription": "One-click On-Air screen-share privacy curtain and automatic chat/notification shield for clean demos and live meetings.",
-      "tags": ["screen-share", "privacy", "meetings", "presentations", "curtain", "offline"]
+      "tags": [
+        "screen-share",
+        "privacy",
+        "meetings",
+        "presentations",
+        "curtain",
+        "offline"
+      ]
     },
     {
       "appName": "AudioLatch",
@@ -206,7 +317,14 @@
       "csprojRelativePath": "AudioLatch\\src\\AudioLatch.App\\AudioLatch.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "WASAPI audio endpoint lock (<100 ms snap-back) and floating microphone mute HUD preventing Bluetooth/HDMI hijacks during calls.",
-      "tags": ["audio", "wasapi", "microphone", "bluetooth", "meetings", "offline"]
+      "tags": [
+        "audio",
+        "wasapi",
+        "microphone",
+        "bluetooth",
+        "meetings",
+        "offline"
+      ]
     },
     {
       "appName": "ScribeVault",
@@ -217,7 +335,14 @@
       "csprojRelativePath": "ScribeVault\\src\\ScribeVault.App\\ScribeVault.App.csproj",
       "iconRelativePath": "ScribeVault\\src\\ScribeVault.App\\Assets\\Images\\app_icon.ico",
       "shortDescription": "100% offline local Whisper GGML audio and video transcription studio exporting clean .SRT, .VTT, .TXT, chaptered Markdown, and JSON.",
-      "tags": ["whisper", "transcription", "subtitles", "srt", "meetings", "offline"]
+      "tags": [
+        "whisper",
+        "transcription",
+        "subtitles",
+        "srt",
+        "meetings",
+        "offline"
+      ]
     },
     {
       "appName": "TidyDrop",
@@ -228,7 +353,14 @@
       "csprojRelativePath": "TidyDrop\\src\\TidyDrop.App\\TidyDrop.App.csproj",
       "iconRelativePath": "TidyDrop\\src\\TidyDrop.App\\Assets\\app_icon.ico",
       "shortDescription": "Offline Downloads and folder organizer with dry-run previews, starter rule packs, duplicate finder, and 1-Click atomic Undo Journal.",
-      "tags": ["file-organizer", "downloads", "automation", "undo", "productivity", "offline"]
+      "tags": [
+        "file-organizer",
+        "downloads",
+        "automation",
+        "undo",
+        "productivity",
+        "offline"
+      ]
     },
     {
       "appName": "QRBeam",
@@ -239,7 +371,14 @@
       "csprojRelativePath": "QRBeam\\src\\QRBeam.App\\QRBeam.App.csproj",
       "iconRelativePath": "QRBeam\\src\\QRBeam.App\\Assets\\app.ico",
       "shortDescription": "Instant offline Wi-Fi QR phone-to-PC file transfer, clipboard beam, camera QR scanner, and SVG/PNG QR generator.",
-      "tags": ["qr", "file-transfer", "wifi", "lan", "mobile-to-pc", "offline"]
+      "tags": [
+        "qr",
+        "file-transfer",
+        "wifi",
+        "lan",
+        "mobile-to-pc",
+        "offline"
+      ]
     },
     {
       "appName": "DeskPulseLan",
@@ -250,7 +389,14 @@
       "csprojRelativePath": "DeskPulseLan\\src\\DeskPulseLan.App\\DeskPulseLan.App.csproj",
       "iconRelativePath": "DeskPulseLan\\src\\DeskPulseLan.App\\Assets\\app.ico",
       "shortDescription": "280 MB/s mutual-TLS encrypted local LAN file drop and password-safe 2-PC clipboard sync without cloud relays.",
-      "tags": ["lan", "file-transfer", "clipboard", "mtls", "local-network", "offline"]
+      "tags": [
+        "lan",
+        "file-transfer",
+        "clipboard",
+        "mtls",
+        "local-network",
+        "offline"
+      ]
     },
     {
       "appName": "ShelfClip",
@@ -261,7 +407,14 @@
       "csprojRelativePath": "ShelfClip\\src\\ShelfClip.App\\ShelfClip.App.csproj",
       "iconRelativePath": "",
       "shortDescription": "Floating edge drag-and-drop file shelf and source-linked context clipboard manager for rapid multi-window Windows workflows.",
-      "tags": ["clipboard", "drag-drop", "shelf", "productivity", "windows", "offline"]
+      "tags": [
+        "clipboard",
+        "drag-drop",
+        "shelf",
+        "productivity",
+        "windows",
+        "offline"
+      ]
     },
     {
       "appName": "IspAlibi",
@@ -272,7 +425,14 @@
       "csprojRelativePath": "IspAlibi\\src\\IspAlibi.App\\IspAlibi.App.csproj",
       "iconRelativePath": "IspAlibi\\src\\IspAlibi.App\\Assets\\app.ico",
       "shortDescription": "2-hop Router vs. ISP outage blackbox monitor isolating Wi-Fi vs. broadband faults with technician-ready PDF evidence reports.",
-      "tags": ["network", "ping", "isp", "outage", "diagnostics", "offline"]
+      "tags": [
+        "network",
+        "ping",
+        "isp",
+        "outage",
+        "diagnostics",
+        "offline"
+      ]
     },
     {
       "appName": "OledSentry",
@@ -283,7 +443,14 @@
       "csprojRelativePath": "OledSentry\\src\\OledSentry.App\\OledSentry.App.csproj",
       "iconRelativePath": "OledSentry\\src\\OledSentry.App\\Assets\\app.ico",
       "shortDescription": "Per-monitor #000000 0-nit OLED burn-in guard, auto-hide taskbar/cursor shield, and DDC/CI hardware brightness dimmer.",
-      "tags": ["oled", "burn-in", "monitor", "ddc-ci", "display", "offline"]
+      "tags": [
+        "oled",
+        "burn-in",
+        "monitor",
+        "ddc-ci",
+        "display",
+        "offline"
+      ]
     },
     {
       "appName": "PantryGuard",
@@ -294,7 +461,304 @@
       "csprojRelativePath": "PantryGuard\\src\\PantryGuard.App\\PantryGuard.App.csproj",
       "iconRelativePath": "PantryGuard\\src\\PantryGuard.App\\Assets\\Icons\\app_icon.ico",
       "shortDescription": "Offline F&B back-office anti-loss hub with multi-level Recipe Food Cost %, POS stock variance reconciliation, HACCP prep labels, and bundled Android Staff companion.",
-      "tags": ["fnb", "restaurant", "cafe", "food-cost", "haccp", "inventory", "offline"]
+      "tags": [
+        "fnb",
+        "restaurant",
+        "cafe",
+        "food-cost",
+        "haccp",
+        "inventory",
+        "offline"
+      ]
+    },
+    {
+      "appName": "ChairSideDesk",
+      "displayName": "ChairSideDesk",
+      "packageIdentifier": "Vietcodex.ChairSideDesk",
+      "slug": "chairsidedesk",
+      "executable": "ChairSideDesk.exe",
+      "csprojRelativePath": "ChairSideDesk\\src\\ChairSideDesk.App\\ChairSideDesk.App.csproj",
+      "iconRelativePath": "ChairSideDesk\\src\\ChairSideDesk.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $199–$500/mo cloud dental intake platforms (YAPI, Modento, Weave) with a 100% offline Windows 10/11 dental front-desk.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "SbomDesk",
+      "displayName": "SbomDesk",
+      "packageIdentifier": "Vietcodex.SbomDesk",
+      "slug": "sbomdesk",
+      "executable": "SbomDesk.exe",
+      "csprojRelativePath": "SbomDesk\\src\\SbomDesk.App\\SbomDesk.App.csproj",
+      "iconRelativePath": "SbomDesk\\src\\SbomDesk.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Comply with EU Cyber Resilience Act (Regulation (EU) 2024/2847 — Art. 14 ENISA live 11 Sep 2026, full CE 11 Dec 2027) 100% offline on Windows 10/11.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "AccessOffice",
+      "displayName": "AccessOffice",
+      "packageIdentifier": "Vietcodex.AccessOffice",
+      "slug": "accessoffice",
+      "executable": "AccessOffice.exe",
+      "csprojRelativePath": "AccessOffice\\src\\AccessOffice.App\\AccessOffice.App.csproj",
+      "iconRelativePath": "AccessOffice\\src\\AccessOffice.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "100% offline Windows 10/11 batch DOCX, PPTX & XLSX WCAG 2.1 AA accessibility auditor, PPTX p:spTree reading-order editor, 4.5:1 contrast auto-fixer & ADA.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "AxleLedger",
+      "displayName": "AxleLedger",
+      "packageIdentifier": "Vietcodex.AxleLedger",
+      "slug": "axleledger",
+      "executable": "AxleLedger.exe",
+      "csprojRelativePath": "AxleLedger\\src\\AxleLedger.App\\AxleLedger.App.csproj",
+      "iconRelativePath": "AxleLedger\\src\\AxleLedger.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $1,200–$6,000/yr per-vehicle fleet SaaS fees (Fleetio $4–$10/unit/mo) with a 100% offline Windows 10/11 Liquid Glass maintenance desk.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "BayLedger",
+      "displayName": "BayLedger",
+      "packageIdentifier": "Vietcodex.BayLedger",
+      "slug": "bayledger",
+      "executable": "BayLedger.exe",
+      "csprojRelativePath": "BayLedger\\src\\BayLedger.App\\BayLedger.App.csproj",
+      "iconRelativePath": "BayLedger\\src\\BayLedger.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $239–$499/mo cloud auto shop subscriptions (Shopmonkey, Tekmetric, AutoLeap) with a 100% offline Windows 10/11 Liquid Glass desk: Repair Orders.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "CaratBench",
+      "displayName": "CaratBench",
+      "packageIdentifier": "Vietcodex.CaratBench",
+      "slug": "caratbench",
+      "executable": "CaratBench.exe",
+      "csprojRelativePath": "CaratBench\\src\\CaratBench.App\\CaratBench.App.csproj",
+      "iconRelativePath": "CaratBench\\src\\CaratBench.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace CaratIQ ($350–$1,000/mo), Jewel360 ($199/mo), The Edge ($3,500+) & Jewelry Shopkeeper ($3,195) with a 100% offline Windows 10/11 Liquid Glass.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "CaseChron",
+      "displayName": "CaseChron",
+      "packageIdentifier": "Vietcodex.CaseChron",
+      "slug": "casechron",
+      "executable": "CaseChron.exe",
+      "csprojRelativePath": "CaseChron\\src\\CaseChron.App\\CaseChron.App.csproj",
+      "iconRelativePath": "CaseChron\\src\\CaseChron.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $35–$350/mo CROSStrax, TrackOps & Casefleet subscriptions with 100% offline Windows 10/11 case chronology, local intake SHA-256 evidence hashing.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "ConsignTag",
+      "displayName": "ConsignTag",
+      "packageIdentifier": "Vietcodex.ConsignTag",
+      "slug": "consigntag",
+      "executable": "ConsignTag.exe",
+      "csprojRelativePath": "ConsignTag\\src\\ConsignTag.App\\ConsignTag.App.csproj",
+      "iconRelativePath": "ConsignTag\\src\\ConsignTag.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "100% offline Windows 10/11 Liquid Glass consignment shop, vintage booth, antique mall & estate sale desk with zero payment processor lock-in: batch.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "FlatRateDesk",
+      "displayName": "FlatRateDesk",
+      "packageIdentifier": "Vietcodex.FlatRateDesk",
+      "slug": "flatratedesk",
+      "executable": "FlatRateDesk.exe",
+      "csprojRelativePath": "FlatRateDesk\\src\\FlatRateDesk.App\\FlatRateDesk.App.csproj",
+      "iconRelativePath": "FlatRateDesk\\src\\FlatRateDesk.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $189–$500/tech/mo ServiceTitan & Housecall Pro with a 100% offline Windows 10/11 Liquid Glass contractor pricebook (208+ HVAC, Plumbing.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "GiveLedger",
+      "displayName": "GiveLedger",
+      "packageIdentifier": "Vietcodex.GiveLedger",
+      "slug": "giveledger",
+      "executable": "GiveLedger.exe",
+      "csprojRelativePath": "GiveLedger\\src\\GiveLedger.App\\GiveLedger.App.csproj",
+      "iconRelativePath": "GiveLedger\\src\\GiveLedger.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "100% offline Windows 10/11 Liquid Glass nonprofit, church, HOA, boosters & club member roster, recurring dues tracker, cash/check & Zeffy/PayPal/Bank CSV.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "HostSplit",
+      "displayName": "HostSplit",
+      "packageIdentifier": "Vietcodex.HostSplit",
+      "slug": "hostsplit",
+      "executable": "HostSplit.exe",
+      "csprojRelativePath": "HostSplit\\src\\HostSplit.App\\HostSplit.App.csproj",
+      "iconRelativePath": "HostSplit\\src\\HostSplit.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $4,200+/yr cloud PMS subscriptions (Guesty, OwnerRez, Clearing) with a 100% offline Windows 10/11 Liquid Glass co-host ledger: unify Airbnb, Vrbo.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "MiterQuote",
+      "displayName": "MiterQuote",
+      "packageIdentifier": "Vietcodex.MiterQuote",
+      "slug": "miterquote",
+      "executable": "MiterQuote.exe",
+      "csprojRelativePath": "MiterQuote\\src\\MiterQuote.App\\MiterQuote.App.csproj",
+      "iconRelativePath": "MiterQuote\\src\\MiterQuote.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "100% offline Windows 10/11 Liquid Glass custom picture framing desk built for FrameReady migrations: exact United-Inch & metric costing, 45° miter waste.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "PressQuote",
+      "displayName": "PressQuote",
+      "packageIdentifier": "Vietcodex.PressQuote",
+      "slug": "pressquote",
+      "executable": "PressQuote.exe",
+      "csprojRelativePath": "PressQuote\\src\\PressQuote.App\\PressQuote.App.csproj",
+      "iconRelativePath": "PressQuote\\src\\PressQuote.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $149–$399/mo Printavo & ShopVOX with a 100% offline Windows 10/11 Liquid Glass screen print, embroidery (.DST/.PES/.JEF/.EXP) stitch counter & DTF.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "RackRunbook",
+      "displayName": "RackRunbook",
+      "packageIdentifier": "Vietcodex.RackRunbook",
+      "slug": "rackrunbook",
+      "executable": "RackRunbook.exe",
+      "csprojRelativePath": "RackRunbook\\src\\RackRunbook.App\\RackRunbook.App.csproj",
+      "iconRelativePath": "RackRunbook\\src\\RackRunbook.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $1,740+/yr 3-year IT Glue contracts and $324/yr Hudu subscriptions on Windows 10/11. 100% offline AES-256-GCM multi-client IT asset vault.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "ReelHash",
+      "displayName": "ReelHash",
+      "packageIdentifier": "Vietcodex.ReelHash",
+      "slug": "reelhash",
+      "executable": "ReelHash.exe",
+      "csprojRelativePath": "ReelHash\\src\\ReelHash.App\\ReelHash.App.csproj",
+      "iconRelativePath": "ReelHash\\src\\ReelHash.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "100% offline Windows 10/11 Liquid Glass DIT workstation: read SD/CFexpress/SSD camera cards strictly read-only once, copy in parallel to 2-4+ RAID/SSD.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "TripLedger",
+      "displayName": "TripLedger",
+      "packageIdentifier": "Vietcodex.TripLedger",
+      "slug": "tripledger",
+      "executable": "TripLedger.exe",
+      "csprojRelativePath": "TripLedger\\src\\TripLedger.App\\TripLedger.App.csproj",
+      "iconRelativePath": "TripLedger\\src\\TripLedger.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "Replace $372–$588/yr cloud travel subscriptions (Travefy, Tern, AXUS) with a 100% offline Windows 10/11 Liquid Glass travel advisor & boat charter desk.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
+    },
+    {
+      "appName": "UnitRoll",
+      "displayName": "UnitRoll",
+      "packageIdentifier": "Vietcodex.UnitRoll",
+      "slug": "unitroll",
+      "executable": "UnitRoll.exe",
+      "csprojRelativePath": "UnitRoll\\src\\UnitRoll.App\\UnitRoll.App.csproj",
+      "iconRelativePath": "UnitRoll\\src\\UnitRoll.App\\Assets\\Icons\\app_icon.ico",
+      "shortDescription": "100% offline Windows 10/11 Liquid Glass self-storage, RV/boat yard, container lot & marina slip visual unit map, monthly rent roll, move-in proration.",
+      "tags": [
+        "windows",
+        "offline",
+        "desktop",
+        "utility"
+      ],
+      "directPublished": false
     }
   ]
 }

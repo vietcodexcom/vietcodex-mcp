@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.GiveLedger
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/giveledger/
+PrivacyUrl: https://vietcodex.dev/giveledger/privacy
+Author: Vietcodex
+PackageName: 'GiveLedger'
+PackageUrl: https://vietcodex.dev/giveledger/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: '100% offline Windows 10/11 Liquid Glass nonprofit, church, HOA, boosters & club member roster, recurring dues tracker, cash/check & Zeffy/PayPal/Bank CSV.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.MergeMint
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -22,7 +22,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/MergeMint-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: D929394E74EF39DB37D6B04F097416217B739AB41087301ED5AE93A722B2CEC6
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/MergeMint-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 4C00561DD449D23CF2130A06BEFBE382E81DC652F7C7947B6316D16BABF775D6
 ManifestType: singleton
 ManifestVersion: 1.6.0

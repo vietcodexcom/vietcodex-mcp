@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.GhostPrompt
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/GhostPrompt-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 20C9E8DEA5EF8986C506E0AF677AD4302BE9B71E5095E6763159A63E82E893B8
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/GhostPrompt-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 454D562E7FEFF1AEB41FD62C3C5BCD5DC998888015A4F6FF9AF1A114F4A70106
 ManifestType: singleton
 ManifestVersion: 1.6.0

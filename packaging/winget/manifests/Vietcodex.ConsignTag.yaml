@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.ConsignTag
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/consigntag/
+Author: Vietcodex
+PackageName: 'ConsignTag'
+PackageUrl: https://vietcodex.dev/consigntag/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: '100% offline Windows 10/11 Liquid Glass consignment shop, vintage booth, antique mall & estate sale desk with zero payment processor lock-in: batch.'
+Tags:
+  - windows
+  - offline
+  - desktop
+  - utility
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/ConsignTag-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 54D0533883F7E8BAB0FC5FDCF7F5484A938BF71385D8E183A4EDC750613C8CCE
+ManifestType: singleton
+ManifestVersion: 1.6.0

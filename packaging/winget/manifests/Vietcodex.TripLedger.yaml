@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.TripLedger
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/tripledger/
+Author: Vietcodex
+PackageName: 'TripLedger'
+PackageUrl: https://vietcodex.dev/tripledger/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: 'Replace $372–$588/yr cloud travel subscriptions (Travefy, Tern, AXUS) with a 100% offline Windows 10/11 Liquid Glass travel advisor & boat charter desk.'
+Tags:
+  - windows
+  - offline
+  - desktop
+  - utility
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/TripLedger-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 262EC6C3056EAB161FB5E5462FD200F934ECB063E89B43B2491C16A31AD2B91C
+ManifestType: singleton
+ManifestVersion: 1.6.0

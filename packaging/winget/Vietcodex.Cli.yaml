@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.Cli
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -27,7 +27,7 @@ Installers:
     NestedInstallerFiles:
       - RelativeFilePath: vcx.exe
         PortableCommandAlias: vcx
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/vcx-win-x64.zip
-    InstallerSha256: 3C55E0CC797C6BEBA538A0C2D387A17905078C633B2844C8628BC071F68691DB
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/vcx-win-x64.zip
+    InstallerSha256: 28F78E12C6FD68F08C653789388889A68327E1A44EC23FBC1BA3CD7D7C29980F
 ManifestType: singleton
 ManifestVersion: 1.6.0

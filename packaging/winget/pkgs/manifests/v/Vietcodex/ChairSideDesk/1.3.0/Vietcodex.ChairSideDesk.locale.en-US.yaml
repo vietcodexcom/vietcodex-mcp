@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.ChairSideDesk
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/chairsidedesk/
+PrivacyUrl: https://vietcodex.dev/chairsidedesk/privacy
+Author: Vietcodex
+PackageName: 'ChairSideDesk'
+PackageUrl: https://vietcodex.dev/chairsidedesk/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace $199–$500/mo cloud dental intake platforms (YAPI, Modento, Weave) with a 100% offline Windows 10/11 dental front-desk.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

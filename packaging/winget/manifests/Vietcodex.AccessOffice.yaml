@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.AccessOffice
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/accessoffice/
+Author: Vietcodex
+PackageName: 'AccessOffice'
+PackageUrl: https://vietcodex.dev/accessoffice/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: '100% offline Windows 10/11 batch DOCX, PPTX & XLSX WCAG 2.1 AA accessibility auditor, PPTX p:spTree reading-order editor, 4.5:1 contrast auto-fixer & ADA.'
+Tags:
+  - windows
+  - offline
+  - desktop
+  - utility
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/AccessOffice-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 62074726B10F29EA093D0E5D93501BC7315EBCF568CF7D49DC1CA2E95B8C4DC0
+ManifestType: singleton
+ManifestVersion: 1.6.0

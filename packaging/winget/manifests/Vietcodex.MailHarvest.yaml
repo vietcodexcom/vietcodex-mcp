@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.MailHarvest
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/MailHarvest-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 3B3244D2150E0A677E05326B37ACDAC853B5452460A1A469846336D03211DFB0
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/MailHarvest-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 637C40FC427CCA14849C2012D64A888CFD5CD3D3B6CB5140C436D1A6E5041F6D
 ManifestType: singleton
 ManifestVersion: 1.6.0

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.FlatRateDesk
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/flatratedesk/
+Author: Vietcodex
+PackageName: 'FlatRateDesk'
+PackageUrl: https://vietcodex.dev/flatratedesk/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: 'Replace $189–$500/tech/mo ServiceTitan & Housecall Pro with a 100% offline Windows 10/11 Liquid Glass contractor pricebook (208+ HVAC, Plumbing.'
+Tags:
+  - windows
+  - offline
+  - desktop
+  - utility
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/FlatRateDesk-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: EC7FEC7D25374D77A86101B5E9BDE28647138EAA5327D63F5DA4521C6A174AB4
+ManifestType: singleton
+ManifestVersion: 1.6.0

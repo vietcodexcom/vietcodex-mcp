@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.BayLedger
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/bayledger/
+PrivacyUrl: https://vietcodex.dev/bayledger/privacy
+Author: Vietcodex
+PackageName: 'BayLedger'
+PackageUrl: https://vietcodex.dev/bayledger/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Replace $239–$499/mo cloud auto shop subscriptions (Shopmonkey, Tekmetric, AutoLeap) with a 100% offline Windows 10/11 Liquid Glass desk: Repair Orders.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

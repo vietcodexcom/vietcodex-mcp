@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.SbomDesk
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/sbomdesk/
+PrivacyUrl: https://vietcodex.dev/sbomdesk/privacy
+Author: Vietcodex
+PackageName: 'SbomDesk'
+PackageUrl: https://vietcodex.dev/sbomdesk/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: 'Comply with EU Cyber Resilience Act (Regulation (EU) 2024/2847 — Art. 14 ENISA live 11 Sep 2026, full CE 11 Dec 2027) 100% offline on Windows 10/11.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -1,0 +1,25 @@
+# Created for microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Vietcodex.AccessOffice
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/accessoffice/
+PrivacyUrl: https://vietcodex.dev/accessoffice/privacy
+Author: Vietcodex
+PackageName: 'AccessOffice'
+PackageUrl: https://vietcodex.dev/accessoffice/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+Copyright: Copyright (c) 2026 Vietcodex
+ShortDescription: '100% offline Windows 10/11 batch DOCX, PPTX & XLSX WCAG 2.1 AA accessibility auditor, PPTX p:spTree reading-order editor, 4.5:1 contrast auto-fixer & ADA.'
+Tags:
+- windows
+- offline
+- desktop
+- utility
+ReleaseNotesUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

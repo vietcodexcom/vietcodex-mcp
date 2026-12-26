@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 
 PackageIdentifier: Vietcodex.ZeroTrace
-PackageVersion: 1.2.1
+PackageVersion: 1.3.0
 PackageLocale: en-US
 Publisher: Vietcodex
 PublisherUrl: https://vietcodex.dev
@@ -23,7 +23,7 @@ Installers:
   - Architecture: x64
     InstallerType: inno
     Scope: user
-    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.2.1/ZeroTrace-Setup-v1.2.1-win-x64.exe
-    InstallerSha256: 69417EF993CC893F07748405C8041EB2BAC4BB18422F386927E5FF8C5A4D0ED9
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/ZeroTrace-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: A899C660E65383D714143CD1237EEF8A1DD1BA812938DEE78B4F50AE13EF5918
 ManifestType: singleton
 ManifestVersion: 1.6.0

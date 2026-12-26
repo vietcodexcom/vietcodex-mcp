@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+
+PackageIdentifier: Vietcodex.AxleLedger
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Vietcodex
+PublisherUrl: https://vietcodex.dev
+PublisherSupportUrl: https://vietcodex.dev/axleledger/
+Author: Vietcodex
+PackageName: 'AxleLedger'
+PackageUrl: https://vietcodex.dev/axleledger/
+License: Proprietary
+LicenseUrl: https://vietcodex.dev/terms
+ShortDescription: 'Replace $1,200–$6,000/yr per-vehicle fleet SaaS fees (Fleetio $4–$10/unit/mo) with a 100% offline Windows 10/11 Liquid Glass maintenance desk.'
+Tags:
+  - windows
+  - offline
+  - desktop
+  - utility
+Installers:
+  - Architecture: x64
+    InstallerType: inno
+    Scope: user
+    InstallerUrl: https://github.com/vietcodexcom/vietcodex-mcp/releases/download/v1.3.0/AxleLedger-Setup-v1.3.0-win-x64.exe
+    InstallerSha256: 1949A28A6CACD985F60D591C8F0D91D59C9B16CAEF1966B4A46486DF34D9AB07
+ManifestType: singleton
+ManifestVersion: 1.6.0
